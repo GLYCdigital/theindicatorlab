@@ -3,16 +3,16 @@ title: "All Indicators — The Lab Report"
 date: 2026-07-19
 draft: false
 type: page
-description: "Every indicator tracked by The Lab Report consensus engine, organized by category. 168 indicators across 20 markets, updated weekly."
+description: "Every indicator tracked by The Lab Report consensus engine, organized by category. 173 indicators across 20 markets, updated weekly."
 ---
 
 Every indicator in The Lab Report has been **independently reviewed by The Indicator Lab** before being added to the consensus engine. We don't blindly dump TA-Lib functions — every signal function is hand-tested against 20 markets.
 
-**Last updated:** November 22, 2026 · **168 indicators** across momentum, volume, trend, and volatility.
+**Last updated:** November 29, 2026 · **173 indicators** across momentum, volume, trend, and volatility.
 
 ---
 
-## Momentum (48)
+## Momentum (49)
 
 Indicators that measure the speed and strength of price movement.
 
@@ -66,6 +66,7 @@ Indicators that measure the speed and strength of price movement.
 | Ehlers Deviation-Scaled Osc 🆕 | [→ Full review](/reviews/ehlers-deviation-scaled-oscillator/) |
 | Ehlers Adaptive Stochastic 🆕 | [→ Full review](/reviews/ehlers-adaptive-stochastic/) |
 | Ehlers Decycler 🆕 | [→ Full review](/reviews/ehlers-decycler/) |
+| Wavetrend Oscillator 🆕 | [→ Full review](/reviews/wavetrend-oscillator-cross-statistics-dots3red/) |
 
 ## Trend (62)
 
@@ -136,7 +137,7 @@ Indicators that identify direction and strength of the prevailing trend.
 | Holt-Winters Forecast 🆕 | [→ Full review](/reviews/holt-winter-trend-forecast/) |
 | Butterworth Spectral Trend 🆕 | [→ Full review](/reviews/butterworth-spectral-trend/) |
 
-## Volume (30)
+## Volume (32)
 
 Indicators that analyze trading volume to confirm or refute price action.
 
@@ -172,8 +173,10 @@ Indicators that analyze trading volume to confirm or refute price action.
 | Positive Volume Index 🆕 | [→ Full review](/reviews/positive-volume-index/) |
 | VWMA 🆕 | [→ Full review](/reviews/volume-weighted-moving-average-vwma/) |
 | Anchored VWAP 🆕 | [→ Full review](/reviews/anchored-vwap/) |
+| Time Segmented Volume 🆕 | [→ Full review](/reviews/time-segmented-volume/) |
+| Volume Flow 🆕 | [→ Full review](/reviews/volume-flow/) |
 
-## Volatility (28)
+## Volatility (30)
 
 Indicators that measure the magnitude of price fluctuations.
 
@@ -207,6 +210,8 @@ Indicators that measure the magnitude of price fluctuations.
 | ATR Percentile 🆕 | [→ Full review](/reviews/atr-percentile/) |
 | STARC Bands 🆕 | [→ Full review](/reviews/starc-bands/) |
 | Bollinger Bands Width 🆕 | [→ Full review](/reviews/bollinger-bands-width/) |
+| Volatility Quality Index 🆕 | [→ Full review](/reviews/volatility-quality-index/) |
+| Waddah Attar Explosion 🆕 | [→ Full review](/reviews/waddah-attar/) |
 
 ---
 
