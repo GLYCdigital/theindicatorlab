@@ -2021,9 +2021,9 @@
       "score": 9.0
     },
     {
-      "slug": "cvd",
-      "title": "CVD Review \u2014 Volume Indicator",
-      "rating": 3,
+      "slug": "crt-liquidity-execution-pro",
+      "title": "Crt Liquidity Execution Pro Review \u2014 Market Structure",
+      "rating": 4,
       "score": 9.0
     }
   ],
@@ -3767,6 +3767,32 @@
       "title": "OBV With Kalman Filter Improv Technicalzen Review \u2014 Volume",
       "rating": 4,
       "score": 13.0
+    }
+  ],
+  "bar-size-balance-exit": [
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "6-indicator-master-fuel-zone-70-80",
+      "title": "6 Indicator Master Fuel Zone 70 80 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "absorption-detection",
+      "title": "Absorption Detection Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-rsi-momentum-engine-algochief",
+      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "rating": 4,
+      "score": 5.0
     }
   ],
   "bat-pattern": [
@@ -7201,6 +7227,32 @@
       "score": 9.0
     }
   ],
+  "crt-liquidity-execution-pro": [
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
+      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "aj-ict-smc",
+      "title": "Aj ICT SMC Review \u2014 Market Structure Indicator",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
   "crt-range-indicator-dynamic-period-grid": [
     {
       "slug": "3-candle-sweep-maximopartners",
@@ -7901,6 +7953,32 @@
       "title": "Acceleration Deceleration Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 8.0
+    }
+  ],
+  "delta-cluster-zone-rejection-pyramid": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "6-indicator-master-fuel-zone-70-80",
+      "title": "6 Indicator Master Fuel Zone 70 80 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "abcd-pattern",
+      "title": "Abcd Pattern Review \u2014 Chart Pattern Indicator",
+      "rating": 4,
+      "score": 5.0
     }
   ],
   "delta-divergence": [
@@ -10901,12 +10979,6 @@
       "score": 5.0
     },
     {
-      "slug": "accum-dist-divergence",
-      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
       "slug": "accumulation-distribution-line-adl",
       "title": "Accumulation Distribution Line ADL Review \u2014 Trend Indicator",
       "rating": 4,
@@ -10915,6 +10987,12 @@
     {
       "slug": "adaptive-alma-20",
       "title": "Adaptive Alma 20 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-moving-average",
+      "title": "Adaptive Moving Average Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -13597,6 +13675,32 @@
       "score": 5.0
     }
   ],
+  "gold-rsi-pro-intraday-bias": [
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-composite-oscillator-aco",
+      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-rsi-momentum-engine-algochief",
+      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "bolinger-bands-range-rsi-oscillator",
+      "title": "Bolinger Bands Range RSI Oscillator Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
   "gold-session-map-sweep-signals": [
     {
       "slug": "1-trendline-strategy",
@@ -16113,8 +16217,8 @@
       "score": 9.0
     },
     {
-      "slug": "dynamic-liquidity-clouds-bigbeluga",
-      "title": "Dynamic Liquidity Clouds Bigbeluga Review \u2014 Market Structure",
+      "slug": "crt-liquidity-execution-pro",
+      "title": "Crt Liquidity Execution Pro Review \u2014 Market Structure",
       "rating": 4,
       "score": 9.0
     }
@@ -16451,8 +16555,8 @@
       "score": 9.0
     },
     {
-      "slug": "crt-range-indicator-dynamic-period-grid",
-      "title": "Crt Range Indicator Dynamic Period Grid Review \u2014 Trend",
+      "slug": "crt-liquidity-execution-pro",
+      "title": "Crt Liquidity Execution Pro Review \u2014 Market Structure",
       "rating": 4,
       "score": 9.0
     }
@@ -30075,8 +30179,34 @@
       "score": 9.0
     },
     {
-      "slug": "eye-rsi-thermometer-eyealgo",
-      "title": "Eye RSI Thermometer Eyealgo Review \u2014 Momentum Indicator",
+      "slug": "crt-liquidity-execution-pro",
+      "title": "Crt Liquidity Execution Pro Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
+  "rsi-smc-signals": [
+    {
+      "slug": "wiselywealth-ema-rsi-smart-money-zone-tracker",
+      "title": "Wiselywealth EMA RSI Smart Money Zone Tracker Review",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "adaptive-rsi-momentum-engine-algochief",
+      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "almazov-trade-smt-monitor",
+      "title": "Almazov Trade Smt Monitor Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 9.0
     }
@@ -31843,8 +31973,8 @@
       "score": 9.0
     },
     {
-      "slug": "dynamic-liquidity-clouds-bigbeluga",
-      "title": "Dynamic Liquidity Clouds Bigbeluga Review \u2014 Market Structure",
+      "slug": "crt-liquidity-execution-pro",
+      "title": "Crt Liquidity Execution Pro Review \u2014 Market Structure",
       "rating": 4,
       "score": 9.0
     }
@@ -32129,8 +32259,8 @@
       "score": 9.0
     },
     {
-      "slug": "dynamic-liquidity-clouds-bigbeluga",
-      "title": "Dynamic Liquidity Clouds Bigbeluga Review \u2014 Market Structure",
+      "slug": "crt-liquidity-execution-pro",
+      "title": "Crt Liquidity Execution Pro Review \u2014 Market Structure",
       "rating": 4,
       "score": 9.0
     }
@@ -32366,7 +32496,7 @@
       "slug": "strong-fu-candle",
       "title": "Strong Fu Candle Review \u2014 Trend Indicator",
       "rating": 4,
-      "score": 12.8
+      "score": 12.9
     }
   ],
   "smartbreak-fibo-traderhook": [
@@ -33371,14 +33501,14 @@
       "score": 5.0
     },
     {
-      "slug": "bollinger-squeeze-breakout-volume",
-      "title": "Bollinger Squeeze Breakout Volume Review \u2014 Volume Indicator",
+      "slug": "configurable-bbrsiaroon-strategy-backtest-for-binary-options",
+      "title": "Configurable Bbrsiaroon Strategy Backtest For Binary Options Review",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "choch-fib-setup-almaghamsi",
-      "title": "CHOCH Fib Setup Almaghamsi Review \u2014 Market Structure",
+      "slug": "cycle-counter-with-phase-and-next-low-projection",
+      "title": "Cycle Counter With Phase And Next Low Projection Review",
       "rating": 4,
       "score": 5.0
     }
@@ -34064,7 +34194,7 @@
       "slug": "multi-timeframe-multi-indicator-dashboard",
       "title": "Multi Timeframe Multi Indicator Dashboard Review \u2014 Trend",
       "rating": 4,
-      "score": 15.8
+      "score": 15.9
     },
     {
       "slug": "rsi-macd-combo",
@@ -35639,8 +35769,8 @@
       "score": 5.0
     },
     {
-      "slug": "beta-indicator",
-      "title": "Beta Indicator Review \u2014 Trend Indicator",
+      "slug": "bar-size-balance-exit",
+      "title": "Bar Size Balance Exit Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
