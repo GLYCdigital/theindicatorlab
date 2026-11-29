@@ -6,7 +6,7 @@ draft: false
 type: reviews
 image: "/screenshots/vwap-bands.png"
 rating: 4
-description: "**"
+description: "VWAP Bands review: volume-weighted price bands with 1/2/3 standard-deviation levels, settings, and how to trade the reversion back to VWAP. Honest 4/5 verdict."
 grounding: "none (no source found)"
 ---
 **Description:**  

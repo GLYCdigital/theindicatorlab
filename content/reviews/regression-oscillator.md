@@ -6,7 +6,7 @@ draft: false
 type: reviews
 image: "/screenshots/regression-oscillator.png"
 rating: 4
-description: "**"
+description: "Regression Oscillator review: linear-regression momentum with divergence detection, smoothing options, and custom bands. Tested settings, pros/cons, and where it beats RSI and MACD. 4/5."
 grounding: "none (no source found)"
 ---
 **description:**  

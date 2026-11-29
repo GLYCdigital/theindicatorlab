@@ -5,7 +5,7 @@ draft: false
 type: reviews
 image: "/screenshots/atr.png"
 rating: 4
-description: "**"
+description: "ATR review: TradingView's built-in Average True Range — Wilder's formula, length/smoothing settings, and how traders use it for stops, targets, and position sizing. 4/5."
 grounding: "none (no source found)"
 ---
 **Description:**  
