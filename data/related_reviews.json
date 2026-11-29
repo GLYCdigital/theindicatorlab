@@ -71,8 +71,8 @@
       "score": 9.0
     },
     {
-      "slug": "helios-multi-session-orb-ib-vwap-atr",
-      "title": "Helios Multi Session Orb Ib VWAP ATR Review \u2014 Volume",
+      "slug": "keltner-channel-structure",
+      "title": "Keltner Channel Structure Review \u2014 Market Structure",
       "rating": 4,
       "score": 9.0
     }
@@ -3223,6 +3223,32 @@
       "score": 5.0
     }
   ],
+  "auto-trend-breaker-lines-fast-slow-multi-tf": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-moving-average",
+      "title": "Adaptive Moving Average Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-rsi-momentum-engine-algochief",
+      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "auto-trend-channels-afd": [
     {
       "slug": "1-trendline-strategy",
@@ -3777,20 +3803,20 @@
       "score": 13.0
     },
     {
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
       "slug": "institutional-order-flow",
       "title": "Institutional Order Flow Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 13.0
     },
     {
-      "slug": "market-microstructure-analytics",
-      "title": "Market Microstructure Analytics Review \u2014 Market Structure",
-      "rating": 4,
-      "score": 13.0
-    },
-    {
-      "slug": "obv-with-kalman-filter-improv-technicalzen",
-      "title": "OBV With Kalman Filter Improv Technicalzen Review \u2014 Volume",
+      "slug": "institutional-trend-liquidity-targets",
+      "title": "Institutional Trend Liquidity Targets Review",
       "rating": 4,
       "score": 13.0
     }
@@ -5239,14 +5265,14 @@
       "score": 8.5
     },
     {
-      "slug": "liquidity-sweep-detector",
-      "title": "Liquidity Sweep Detector Review \u2014 Market Structure Indicator",
+      "slug": "order-flow-profiler",
+      "title": "Order Flow Profiler Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 8.5
     },
     {
-      "slug": "order-flow-profiler",
-      "title": "Order Flow Profiler Review \u2014 Volume Indicator",
+      "slug": "smart-money-concepts",
+      "title": "Smart Money Concepts Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 8.5
     }
@@ -6695,14 +6721,14 @@
       "score": 13.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
-      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
+      "slug": "institutional-trend-liquidity-targets",
+      "title": "Institutional Trend Liquidity Targets Review",
       "rating": 4,
       "score": 13.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow",
-      "title": "Liquidity Absorption And Rejection Orderflow Review",
+      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
+      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
       "rating": 4,
       "score": 13.0
     }
@@ -6935,10 +6961,10 @@
       "score": 9.0
     },
     {
-      "slug": "1-trendline-strategy",
-      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
+      "slug": "fractal-drift-continuity-trend-schizoquant",
+      "title": "Fractal Drift Continuity Trend Schizoquant Review \u2014 Trend",
       "rating": 4,
-      "score": 5.0
+      "score": 5.8
     }
   ],
   "confluence-dual-oscillator": [
@@ -9399,14 +9425,14 @@
       "score": 8.0
     },
     {
-      "slug": "automatic-support-resistance",
-      "title": "Automatic Support Resistance Review \u2014 Support & Resistance",
+      "slug": "atr-raw",
+      "title": "ATR Raw Review \u2014 Volatility Indicator",
       "rating": 4,
       "score": 8.0
     },
     {
-      "slug": "backtesting-dashboard",
-      "title": "Backtesting Dashboard Review \u2014 Trend Indicator",
+      "slug": "automatic-support-resistance",
+      "title": "Automatic Support Resistance Review \u2014 Support & Resistance",
       "rating": 4,
       "score": 8.0
     }
@@ -12297,6 +12323,32 @@
       "score": 5.0
     }
   ],
+  "flip-break-momentum-pyramid": [
+    {
+      "slug": "6-indicator-master",
+      "title": "6 Indicator Master Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-t3-hull-backquant",
+      "title": "Adaptive T3 Hull Backquant Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "advance-range-detector",
+      "title": "Advance Range Detector Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "floor-pivots": [
     {
       "slug": "adaptive-trend-lines",
@@ -12711,6 +12763,32 @@
       "title": "Awesome Oscillator Bill Williams Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 12.0
+    }
+  ],
+  "fractal-drift-continuity-trend-schizoquant": [
+    {
+      "slug": "fractal-adaptive-ma",
+      "title": "Fractal Adaptive Ma Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "fractal-breakout",
+      "title": "Fractal Breakout Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "fractal-chaos-bands",
+      "title": "Fractal Chaos Bands Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "fractal-chaos-oscillator",
+      "title": "Fractal Chaos Oscillator Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
     }
   ],
   "fractal-levels": [
@@ -14501,8 +14579,8 @@
       "score": 9.0
     },
     {
-      "slug": "1h-4h-swing-high-low-zones-icc",
-      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
       "rating": 4,
       "score": 9.0
     }
@@ -15183,6 +15261,32 @@
       "score": 5.0
     }
   ],
+  "hull-for-loop-viresearch": [
+    {
+      "slug": "3-way-bollinger-trend-zynalgo",
+      "title": "3 Way Bollinger Trend Zynalgo Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "4h-15m-alignment-trend-candles",
+      "title": "4h 15m Alignment Trend Candles Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "6-indicator-master-fuel-zone-70-80",
+      "title": "6 Indicator Master Fuel Zone 70 80 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "6-indicator-master",
+      "title": "6 Indicator Master Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "hull-ma-cross-signal": [
     {
       "slug": "alma-arnaud-legoux",
@@ -15235,16 +15339,36 @@
       "score": 8.0
     }
   ],
-  "hull-market-structure-boswaves": [
+  "hull-ma-with-alerts-and-labels": [
     {
-      "slug": "1h-4h-swing-high-low-zones-icc",
-      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "slug": "1-trendline-strategy",
+      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "8020-system-indicator",
-      "title": "8020 System Indicator Review \u2014 Trend Indicator",
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "6-indicator-master",
+      "title": "6 Indicator Master Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "abcd-pattern",
+      "title": "Abcd Pattern Review \u2014 Chart Pattern Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
+  "hull-market-structure-boswaves": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     },
@@ -15257,6 +15381,12 @@
     {
       "slug": "accum-dist-divergence",
       "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "accumulation-distribution-line-adl",
+      "title": "Accumulation Distribution Line ADL Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -15935,6 +16065,32 @@
       "title": "Equal Highs Lows Liquidity Pool Engine Algo Aakash Review",
       "rating": 4,
       "score": 12.0
+    }
+  ],
+  "ict-fibonacci-institutional-levels": [
+    {
+      "slug": "banker-hot-money-flow-tracker",
+      "title": "Banker Hot Money Flow Tracker Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "institutional-order-flow",
+      "title": "Institutional Order Flow Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "institutional-trend-liquidity-targets",
+      "title": "Institutional Trend Liquidity Targets Review",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
+      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
+      "rating": 4,
+      "score": 13.0
     }
   ],
   "ict-fractal-model-htf-candles-cisd-c2-targets-lunqfx": [
@@ -16679,14 +16835,40 @@
       "score": 13.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
-      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
       "rating": 4,
       "score": 13.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow",
-      "title": "Liquidity Absorption And Rejection Orderflow Review",
+      "slug": "institutional-trend-liquidity-targets",
+      "title": "Institutional Trend Liquidity Targets Review",
+      "rating": 4,
+      "score": 13.0
+    }
+  ],
+  "institutional-trend-liquidity-targets": [
+    {
+      "slug": "banker-hot-money-flow-tracker",
+      "title": "Banker Hot Money Flow Tracker Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "cme-institutional-order-flow-amt-lens",
+      "title": "Cme Institutional Order Flow Amt Lens Review \u2014 Volume",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "institutional-order-flow",
+      "title": "Institutional Order Flow Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 13.0
     }
@@ -18349,8 +18531,8 @@
       "score": 13.0
     },
     {
-      "slug": "institutional-order-flow",
-      "title": "Institutional Order Flow Review \u2014 Volume Indicator",
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
       "rating": 4,
       "score": 13.0
     }
@@ -18375,8 +18557,8 @@
       "score": 13.0
     },
     {
-      "slug": "institutional-order-flow",
-      "title": "Institutional Order Flow Review \u2014 Volume Indicator",
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
       "rating": 4,
       "score": 13.0
     }
@@ -18693,6 +18875,32 @@
       "score": 9.0
     }
   ],
+  "liquidity-hunter-joat": [
+    {
+      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
+      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "aj-ict-smc",
+      "title": "Aj ICT SMC Review \u2014 Market Structure Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "apex-order-block-liquidity-engine-aoble",
+      "title": "Apex Order Block Liquidity Engine Aoble Review",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
   "liquidity-hunter-pro-smc-edition-thomas": [
     {
       "slug": "adaptive-liquidity-reclaim-map-phenlabs",
@@ -18961,20 +19169,20 @@
       "score": 13.0
     },
     {
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "institutional-trend-liquidity-targets",
+      "title": "Institutional Trend Liquidity Targets Review",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
       "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
       "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
-      "rating": 4,
-      "score": 13.0
-    },
-    {
-      "slug": "liquidity-absorption-and-rejection-orderflow",
-      "title": "Liquidity Absorption And Rejection Orderflow Review",
-      "rating": 4,
-      "score": 13.0
-    },
-    {
-      "slug": "market-microstructure-analytics",
-      "title": "Market Microstructure Analytics Review \u2014 Market Structure",
       "rating": 4,
       "score": 13.0
     }
@@ -27287,15 +27495,15 @@
       "score": 5.0
     },
     {
-      "slug": "8020-system-indicator",
-      "title": "8020 System Indicator Review \u2014 Trend Indicator",
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
-      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
-      "rating": 4,
+      "slug": "accumulation-swing-index",
+      "title": "Accumulation Swing Index Review \u2014 Trend Indicator",
+      "rating": 3,
       "score": 5.0
     }
   ],
@@ -28703,6 +28911,32 @@
       "score": 5.0
     }
   ],
+  "recent-swing-highs-lows": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "accumulation-swing-index",
+      "title": "Accumulation Swing Index Review \u2014 Trend Indicator",
+      "rating": 3,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-ai-indicator",
+      "title": "Adaptive AI Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "rectangle-pattern": [
     {
       "slug": "1-trendline-strategy",
@@ -29589,12 +29823,6 @@
   ],
   "rolling-candle-profile-with-buy-sell-signals-zeiierman": [
     {
-      "slug": "1h-4h-swing-high-low-zones-icc",
-      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
       "slug": "20-50-ema-pullback-tap-indicator",
       "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
       "rating": 4,
@@ -29609,6 +29837,12 @@
     {
       "slug": "6-indicator-master",
       "title": "6 Indicator Master Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-decycler-supertrend-schizoquant",
+      "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
       "rating": 4,
       "score": 5.0
     }
@@ -31921,8 +32155,8 @@
       "score": 13.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
-      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
+      "slug": "institutional-trend-liquidity-targets",
+      "title": "Institutional Trend Liquidity Targets Review",
       "rating": 4,
       "score": 13.0
     }
@@ -32065,6 +32299,12 @@
       "score": 13.0
     },
     {
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
       "slug": "smart-money-concepts",
       "title": "Smart Money Concepts Review \u2014 Volume Indicator",
       "rating": 4,
@@ -32075,12 +32315,6 @@
       "title": "Smart Money Fibonacci Ote Engine Chartprime Review \u2014 Volume",
       "rating": 4,
       "score": 13.0
-    },
-    {
-      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
-      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
-      "rating": 4,
-      "score": 12.5
     }
   ],
   "smart-money-concepts-axealgo": [
@@ -32149,14 +32383,14 @@
       "score": 13.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
-      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
       "rating": 4,
       "score": 13.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow",
-      "title": "Liquidity Absorption And Rejection Orderflow Review",
+      "slug": "institutional-trend-liquidity-targets",
+      "title": "Institutional Trend Liquidity Targets Review",
       "rating": 4,
       "score": 13.0
     }
@@ -32195,20 +32429,20 @@
       "score": 13.0
     },
     {
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "institutional-trend-liquidity-targets",
+      "title": "Institutional Trend Liquidity Targets Review",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
       "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
       "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
-      "rating": 4,
-      "score": 13.0
-    },
-    {
-      "slug": "liquidity-absorption-and-rejection-orderflow",
-      "title": "Liquidity Absorption And Rejection Orderflow Review",
-      "rating": 4,
-      "score": 13.0
-    },
-    {
-      "slug": "liquidity-sweep-detector",
-      "title": "Liquidity Sweep Detector Review \u2014 Market Structure Indicator",
       "rating": 4,
       "score": 13.0
     }
@@ -32487,14 +32721,14 @@
       "score": 13.0
     },
     {
-      "slug": "institutional-order-flow",
-      "title": "Institutional Order Flow Review \u2014 Volume Indicator",
+      "slug": "ict-fibonacci-institutional-levels",
+      "title": "ICT Fibonacci Institutional Levels Review \u2014 Market Structure",
       "rating": 4,
       "score": 13.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
-      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
+      "slug": "institutional-order-flow",
+      "title": "Institutional Order Flow Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 13.0
     }
@@ -34830,7 +35064,7 @@
       "slug": "signal-fusion-engine",
       "title": "Signal Fusion Engine Review \u2014 Trend Indicator",
       "rating": 4,
-      "score": 10.8
+      "score": 10.9
     },
     {
       "slug": "0dte-scalper-kalman-supertrend-and-adx-volatility-waves",
@@ -40940,13 +41174,13 @@
       "slug": "rsi-macd-combo",
       "title": "RSI MACD Combo Review \u2014 Momentum Indicator",
       "rating": 4,
-      "score": 13.4
+      "score": 13.5
     },
     {
       "slug": "rsi-macd-confluence",
       "title": "RSI MACD Confluence Review \u2014 Momentum Indicator",
       "rating": 4,
-      "score": 13.4
+      "score": 13.5
     }
   ],
   "wake-up-master": [
