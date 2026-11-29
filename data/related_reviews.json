@@ -2001,6 +2001,32 @@
       "score": 5.0
     }
   ],
+  "almazov-trade-random-draw-opening-range": [
+    {
+      "slug": "3d-market-profile-boswaves",
+      "title": "3d Market Profile Boswaves Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "4h-15m-alignment-trend-candles",
+      "title": "4h 15m Alignment Trend Candles Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "almazov-trade-smt-monitor": [
     {
       "slug": "accum-dist-divergence",
@@ -5213,14 +5239,14 @@
       "score": 8.5
     },
     {
-      "slug": "order-flow-profiler",
-      "title": "Order Flow Profiler Review \u2014 Volume Indicator",
+      "slug": "liquidity-sweep-detector",
+      "title": "Liquidity Sweep Detector Review \u2014 Market Structure Indicator",
       "rating": 4,
       "score": 8.5
     },
     {
-      "slug": "smart-money-concepts",
-      "title": "Smart Money Concepts Review \u2014 Volume Indicator",
+      "slug": "order-flow-profiler",
+      "title": "Order Flow Profiler Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 8.5
     }
@@ -9373,14 +9399,14 @@
       "score": 8.0
     },
     {
-      "slug": "atr-raw",
-      "title": "ATR Raw Review \u2014 Volatility Indicator",
+      "slug": "automatic-support-resistance",
+      "title": "Automatic Support Resistance Review \u2014 Support & Resistance",
       "rating": 4,
       "score": 8.0
     },
     {
-      "slug": "automatic-support-resistance",
-      "title": "Automatic Support Resistance Review \u2014 Support & Resistance",
+      "slug": "backtesting-dashboard",
+      "title": "Backtesting Dashboard Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -10685,6 +10711,32 @@
       "score": 9.0
     }
   ],
+  "ema200-regime-bos-choch-2x-fvg-strategy": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-way-bollinger-trend-zynalgo",
+      "title": "3 Way Bollinger Trend Zynalgo Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "6-indicator-master-fuel-zone-70-80",
+      "title": "6 Indicator Master Fuel Zone 70 80 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "ema30-band-breakout-by-el-cober": [
     {
       "slug": "bollinger-bands-with-ema",
@@ -11745,8 +11797,8 @@
       "score": 5.0
     },
     {
-      "slug": "almazov-trade-trend-retracement",
-      "title": "Almazov Trade Trend Retracement Review",
+      "slug": "almazov-trade-random-draw-opening-range",
+      "title": "Almazov Trade Random Draw Opening Range Review \u2014 Trend",
       "rating": 4,
       "score": 5.0
     }
@@ -15191,6 +15243,12 @@
       "score": 5.0
     },
     {
+      "slug": "8020-system-indicator",
+      "title": "8020 System Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
       "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
       "rating": 4,
@@ -15199,12 +15257,6 @@
     {
       "slug": "accum-dist-divergence",
       "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "accumulation-distribution-line-adl",
-      "title": "Accumulation Distribution Line ADL Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -17673,8 +17725,8 @@
       "score": 5.0
     },
     {
-      "slug": "alpha-signal-engine",
-      "title": "Alpha Signal Engine Review \u2014 Trend Indicator",
+      "slug": "almazov-trade-random-draw-opening-range",
+      "title": "Almazov Trade Random Draw Opening Range Review \u2014 Trend",
       "rating": 4,
       "score": 5.0
     }
@@ -27235,15 +27287,15 @@
       "score": 5.0
     },
     {
-      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
-      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "slug": "8020-system-indicator",
+      "title": "8020 System Indicator Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "accumulation-swing-index",
-      "title": "Accumulation Swing Index Review \u2014 Trend Indicator",
-      "rating": 3,
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "rating": 4,
       "score": 5.0
     }
   ],
@@ -29065,6 +29117,32 @@
       "title": "Center Of Gravity Cog Oscillator Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 12.0
+    }
+  ],
+  "relative-strength-rotation-gabremoku": [
+    {
+      "slug": "adaptive-trend-pulse-jpt",
+      "title": "Adaptive Trend Pulse Jpt Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "advanced-swing-volume-frequency-profile-bigbeluga",
+      "title": "Advanced Swing Volume Frequency Profile Bigbeluga Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adx-average-directional-index",
+      "title": "ADX Average Directional Index Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adx-mtf",
+      "title": "ADX MTF Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
     }
   ],
   "relative-vigor-index": [
@@ -33495,6 +33573,12 @@
       "score": 5.0
     },
     {
+      "slug": "almazov-trade-random-draw-opening-range",
+      "title": "Almazov Trade Random Draw Opening Range Review \u2014 Trend",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "backtesting-dashboard",
       "title": "Backtesting Dashboard Review \u2014 Trend Indicator",
       "rating": 4,
@@ -33503,12 +33587,6 @@
     {
       "slug": "configurable-bbrsiaroon-strategy-backtest-for-binary-options",
       "title": "Configurable Bbrsiaroon Strategy Backtest For Binary Options Review",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "cycle-counter-with-phase-and-next-low-projection",
-      "title": "Cycle Counter With Phase And Next Low Projection Review",
       "rating": 4,
       "score": 5.0
     }
@@ -34549,6 +34627,32 @@
     {
       "slug": "adaptive-composite-oscillator-aco",
       "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
+  "stryk-edge": [
+    {
+      "slug": "6-indicator-master-fuel-zone-70-80",
+      "title": "6 Indicator Master Fuel Zone 70 80 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "algoz-pro-price-action",
+      "title": "Algoz Pro Price Action Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "almazov-trade-opening-range",
+      "title": "Almazov Trade Opening Range Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "almazov-trade-random-draw-opening-range",
+      "title": "Almazov Trade Random Draw Opening Range Review \u2014 Trend",
       "rating": 4,
       "score": 5.0
     }
