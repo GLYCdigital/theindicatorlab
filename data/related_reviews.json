@@ -611,14 +611,14 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     },
     {
-      "slug": "adaptive-decycler-supertrend-schizoquant",
-      "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
+      "slug": "adaptive-composite-oscillator-aco",
+      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
       "rating": 4,
       "score": 9.0
     }
@@ -663,14 +663,40 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     },
     {
-      "slug": "adaptive-decycler-supertrend-schizoquant",
-      "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
+      "slug": "adaptive-composite-oscillator-aco",
+      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
+  "adaptive-chandelier-stop-pullback-signals-afd": [
+    {
+      "slug": "adaptive-ai-indicator",
+      "title": "Adaptive AI Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-alma-20",
+      "title": "Adaptive Alma 20 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-bollinger-bands",
+      "title": "Adaptive Bollinger Bands Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-breakout-oscillator-schizoquant",
+      "title": "Adaptive Breakout Oscillator Schizoquant Review \u2014 Momentum",
       "rating": 4,
       "score": 9.0
     }
@@ -877,8 +903,8 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     }
@@ -1007,8 +1033,8 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     }
@@ -1059,8 +1085,8 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     }
@@ -1423,8 +1449,8 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     }
@@ -1495,14 +1521,14 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-trend-bands",
-      "title": "Adaptive Trend Bands Review \u2014 Volatility Indicator",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "adx-mtf",
-      "title": "ADX MTF Review \u2014 Trend Indicator",
+      "slug": "adaptive-trend-bands",
+      "title": "Adaptive Trend Bands Review \u2014 Volatility Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -3913,14 +3939,14 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-rsi-momentum-engine-algochief",
-      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
-      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "slug": "adaptive-rsi-momentum-engine-algochief",
+      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -4235,6 +4261,32 @@
       "title": "Ichimoku Cloud Axealgo Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
+    }
+  ],
+  "blackcat-l2-better-donchian-trend-ranges": [
+    {
+      "slug": "0dte-scalper-kalman-supertrend-and-adx-volatility-waves",
+      "title": "0DTE Scalper Kalman Supertrend And ADX Volatility Waves Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "3-way-bollinger-trend-zynalgo",
+      "title": "3 Way Bollinger Trend Zynalgo Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-bollinger-bands",
+      "title": "Adaptive Bollinger Bands Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
     }
   ],
   "blackcat-l2-volatility-shield": [
@@ -4875,14 +4927,14 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "adaptive-decycler-supertrend-schizoquant",
-      "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
+      "slug": "adaptive-composite-oscillator-aco",
+      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -7773,6 +7825,32 @@
       "score": 5.0
     }
   ],
+  "daily-scalper-ultrapro": [
+    {
+      "slug": "6-indicator-master-fuel-zone-70-80",
+      "title": "6 Indicator Master Fuel Zone 70 80 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-rsi-momentum-engine-algochief",
+      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-t3-hull-backquant",
+      "title": "Adaptive T3 Hull Backquant Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "dark-cloud-cover": [
     {
       "slug": "1-trendline-strategy",
@@ -8807,8 +8885,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-flow-channel",
-      "title": "Adaptive Flow Channel Review \u2014 Volume Indicator",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     }
@@ -11343,6 +11421,12 @@
       "score": 5.0
     },
     {
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "adx-divergence",
       "title": "ADX Divergence Review \u2014 Momentum Indicator",
       "rating": 4,
@@ -11351,12 +11435,6 @@
     {
       "slug": "adx-with-di-di",
       "title": "ADX With Di Di Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "ag-pro-cci-reversion-quality-agpro-series",
-      "title": "Ag Pro CCI Reversion Quality Agpro Series Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -12357,6 +12435,12 @@
       "score": 5.0
     },
     {
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
       "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
       "rating": 4,
@@ -12365,12 +12449,6 @@
     {
       "slug": "adaptive-t3-hull-backquant",
       "title": "Adaptive T3 Hull Backquant Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "advance-range-detector",
-      "title": "Advance Range Detector Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -13643,8 +13721,8 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     }
@@ -15259,6 +15337,32 @@
       "title": "Accumulation Distribution Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 8.0
+    }
+  ],
+  "huge-liquidity-hunt-s-d-zones-jpt": [
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
+      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "aj-ict-smc",
+      "title": "Aj ICT SMC Review \u2014 Market Structure Indicator",
+      "rating": 4,
+      "score": 9.0
     }
   ],
   "hull-dmi-mattes": [
@@ -20183,6 +20287,12 @@
       "score": 5.0
     },
     {
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "adaptive-composite-oscillator-aco",
       "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
       "rating": 4,
@@ -20191,12 +20301,6 @@
     {
       "slug": "adaptive-decycler-supertrend-schizoquant",
       "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "adx-with-di-di",
-      "title": "ADX With Di Di Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -20391,6 +20495,12 @@
       "score": 8.0
     },
     {
+      "slug": "accumulation-distribution",
+      "title": "Accumulation Distribution Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 8.0
+    },
+    {
       "slug": "adaptive-swing-timing-engine-algopoint",
       "title": "Adaptive Swing Timing Engine Algopoint Review \u2014 Trend",
       "rating": 4,
@@ -20399,12 +20509,6 @@
     {
       "slug": "ai-predictive-flow",
       "title": "AI Predictive Flow Review \u2014 Market Structure Indicator",
-      "rating": 4,
-      "score": 8.0
-    },
-    {
-      "slug": "anchored-vwap",
-      "title": "Anchored VWAP Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -20613,6 +20717,32 @@
     {
       "slug": "adaptive-envelopes",
       "title": "Adaptive Envelopes Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
+  "mad-mtf-divergence-scanner": [
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adx-divergence",
+      "title": "ADX Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "ag-pro-obv-pressure-divergence-agpro-series",
+      "title": "Ag Pro OBV Pressure Divergence Agpro Series Review \u2014 Volume",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "aroon-divergence",
+      "title": "Aroon Divergence Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 9.0
     }
@@ -23725,14 +23855,14 @@
       "score": 5.0
     },
     {
-      "slug": "adx-mtf",
-      "title": "ADX MTF Review \u2014 Trend Indicator",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "algo-price-action-signals",
-      "title": "Algo Price Action Signals Review \u2014 Trend Indicator",
+      "slug": "adx-mtf",
+      "title": "ADX MTF Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -24271,14 +24401,14 @@
       "score": 5.0
     },
     {
-      "slug": "ag-pro-obv-pressure-divergence-agpro-series",
-      "title": "Ag Pro OBV Pressure Divergence Agpro Series Review \u2014 Volume",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "algoz-pro-price-action",
-      "title": "Algoz Pro Price Action Review \u2014 Trend Indicator",
+      "slug": "ag-pro-obv-pressure-divergence-agpro-series",
+      "title": "Ag Pro OBV Pressure Divergence Agpro Series Review \u2014 Volume",
       "rating": 4,
       "score": 5.0
     }
@@ -24713,14 +24843,14 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-flow-channel",
-      "title": "Adaptive Flow Channel Review \u2014 Volume Indicator",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
-      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "slug": "adaptive-flow-channel",
+      "title": "Adaptive Flow Channel Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -26781,6 +26911,12 @@
   ],
   "pivot-points": [
     {
+      "slug": "accumulation-distribution",
+      "title": "Accumulation Distribution Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 8.0
+    },
+    {
       "slug": "adaptive-trend-lines",
       "title": "Adaptive Trend Lines Review \u2014 Trend Indicator",
       "rating": 4,
@@ -26795,12 +26931,6 @@
     {
       "slug": "andrews-pitchfork",
       "title": "Andrews Pitchfork Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 8.0
-    },
-    {
-      "slug": "aroon-divergence",
-      "title": "Aroon Divergence Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -29797,6 +29927,12 @@
   ],
   "ribbon-trend-y-algo": [
     {
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "adaptive-t3-hull-backquant",
       "title": "Adaptive T3 Hull Backquant Review \u2014 Trend Indicator",
       "rating": 4,
@@ -29811,12 +29947,6 @@
     {
       "slug": "algoz-pro-price-action",
       "title": "Algoz Pro Price Action Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "alma-ema-ribbon-by-zdmre",
-      "title": "Alma EMA Ribbon By Zdmre Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -30115,6 +30245,12 @@
       "score": 5.0
     },
     {
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "adaptive-composite-oscillator-aco",
       "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
       "rating": 4,
@@ -30123,12 +30259,6 @@
     {
       "slug": "adaptive-dual-engine-strategy-momentum-mean-reversion-bt",
       "title": "Adaptive Dual Engine Strategy Momentum Mean Reversion Bt Review",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "adaptive-envelopes",
-      "title": "Adaptive Envelopes Review \u2014 Volatility Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -34772,13 +34902,13 @@
       "slug": "rsi-macd-combo",
       "title": "RSI MACD Combo Review \u2014 Momentum Indicator",
       "rating": 4,
-      "score": 15.1
+      "score": 15.2
     },
     {
       "slug": "rsi-macd-confluence",
       "title": "RSI MACD Confluence Review \u2014 Momentum Indicator",
       "rating": 4,
-      "score": 15.1
+      "score": 15.2
     },
     {
       "slug": "center-of-gravity-cog-oscillator",
@@ -35041,8 +35171,8 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     }
@@ -35133,6 +35263,12 @@
       "score": 5.0
     },
     {
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "algoz-pro-price-action",
       "title": "Algoz Pro Price Action Review \u2014 Trend Indicator",
       "rating": 4,
@@ -35141,12 +35277,6 @@
     {
       "slug": "almazov-trade-opening-range",
       "title": "Almazov Trade Opening Range Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "almazov-trade-random-draw-opening-range",
-      "title": "Almazov Trade Random Draw Opening Range Review \u2014 Trend",
       "rating": 4,
       "score": 5.0
     }
@@ -36367,8 +36497,8 @@
       "score": 9.0
     },
     {
-      "slug": "adaptive-composite-oscillator-aco",
-      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 9.0
     }
@@ -37147,8 +37277,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-moving-average",
-      "title": "Adaptive Moving Average Review \u2014 Trend Indicator",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     }
@@ -37745,8 +37875,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
-      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
       "rating": 4,
       "score": 5.0
     }
@@ -41512,13 +41642,13 @@
       "slug": "rsi-macd-combo",
       "title": "RSI MACD Combo Review \u2014 Momentum Indicator",
       "rating": 4,
-      "score": 13.4
+      "score": 13.5
     },
     {
       "slug": "rsi-macd-confluence",
       "title": "RSI MACD Confluence Review \u2014 Momentum Indicator",
       "rating": 4,
-      "score": 13.4
+      "score": 13.5
     }
   ],
   "wake-up-master": [
