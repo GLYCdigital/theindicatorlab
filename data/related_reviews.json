@@ -5259,22 +5259,22 @@
       "score": 9.0
     },
     {
-      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
-      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
-      "rating": 4,
-      "score": 8.5
-    },
-    {
       "slug": "liquidity-sweep-detector",
       "title": "Liquidity Sweep Detector Review \u2014 Market Structure Indicator",
       "rating": 4,
       "score": 8.5
     },
     {
+      "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
+      "title": "Liquidity Absorption And Rejection Orderflow Maxmaserati Review",
+      "rating": 4,
+      "score": 8.4
+    },
+    {
       "slug": "order-flow-profiler",
       "title": "Order Flow Profiler Review \u2014 Volume Indicator",
       "rating": 4,
-      "score": 8.5
+      "score": 8.4
     }
   ],
   "buyers-sellers-profile-dynamic-s-r": [
@@ -5487,6 +5487,12 @@
   ],
   "candlestick-patterns": [
     {
+      "slug": "1-trendline-strategy",
+      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 8.0
+    },
+    {
       "slug": "abcd-pattern",
       "title": "Abcd Pattern Review \u2014 Chart Pattern Indicator",
       "rating": 4,
@@ -5501,12 +5507,6 @@
     {
       "slug": "adaptive-dual-engine-strategy-momentum-mean-reversion-bt",
       "title": "Adaptive Dual Engine Strategy Momentum Mean Reversion Bt Review",
-      "rating": 4,
-      "score": 8.0
-    },
-    {
-      "slug": "adx-average-directional-index",
-      "title": "ADX Average Directional Index Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -14905,6 +14905,12 @@
       "score": 5.0
     },
     {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "adaptive-liquidity-reclaim-map-phenlabs",
       "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
       "rating": 4,
@@ -14913,12 +14919,6 @@
     {
       "slug": "adaptive-trend-pulse-jpt",
       "title": "Adaptive Trend Pulse Jpt Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "adx-average-directional-index",
-      "title": "ADX Average Directional Index Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -16277,6 +16277,12 @@
   ],
   "ict-sessions-killzones": [
     {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
       "slug": "adaptive-liquidity-reclaim-map-phenlabs",
       "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
       "rating": 4,
@@ -16289,14 +16295,8 @@
       "score": 9.0
     },
     {
-      "slug": "breaker-block-detector-algotim",
-      "title": "Breaker Block Detector Algotim Review \u2014 Market Structure",
-      "rating": 4,
-      "score": 9.0
-    },
-    {
-      "slug": "breaker-blocks",
-      "title": "Breaker Blocks Review \u2014 Market Structure Indicator",
+      "slug": "ajay-strong-smart-money-scalper",
+      "title": "Ajay Strong Smart Money Scalper Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 9.0
     }
@@ -16399,8 +16399,8 @@
       "score": 8.0
     },
     {
-      "slug": "alpha-signal-engine",
-      "title": "Alpha Signal Engine Review \u2014 Trend Indicator",
+      "slug": "ajay-strong-smart-money-scalper",
+      "title": "Ajay Strong Smart Money Scalper Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -21723,14 +21723,14 @@
       "score": 8.0
     },
     {
-      "slug": "atr-bands",
-      "title": "ATR Bands Review \u2014 Volatility Indicator",
+      "slug": "ajay-strong-smart-money-scalper",
+      "title": "Ajay Strong Smart Money Scalper Review \u2014 Volume Indicator",
       "rating": 4,
       "score": 8.0
     },
     {
-      "slug": "average-true-range-simple",
-      "title": "Average True Range Simple Review \u2014 Trend Indicator",
+      "slug": "atr-bands",
+      "title": "ATR Bands Review \u2014 Volatility Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -24857,6 +24857,12 @@
   ],
   "on-chain-indicator-crypto": [
     {
+      "slug": "1-trendline-strategy",
+      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 8.0
+    },
+    {
       "slug": "accumulation-distribution",
       "title": "Accumulation Distribution Review \u2014 Trend Indicator",
       "rating": 4,
@@ -24871,12 +24877,6 @@
     {
       "slug": "ai-predictive-flow",
       "title": "AI Predictive Flow Review \u2014 Market Structure Indicator",
-      "rating": 4,
-      "score": 8.0
-    },
-    {
-      "slug": "average-true-range-simple",
-      "title": "Average True Range Simple Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -24935,6 +24935,12 @@
   ],
   "open-interest": [
     {
+      "slug": "1-trendline-strategy",
+      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 8.0
+    },
+    {
       "slug": "a-l-p-h-a-x-surge",
       "title": "Alphax Surge Review \u2014 Trend Indicator",
       "rating": 4,
@@ -24949,12 +24955,6 @@
     {
       "slug": "accelerator-oscillator",
       "title": "Accelerator Oscillator Review \u2014 Momentum Indicator",
-      "rating": 4,
-      "score": 8.0
-    },
-    {
-      "slug": "accumulation-distribution",
-      "title": "Accumulation Distribution Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -30133,6 +30133,32 @@
       "score": 5.0
     }
   ],
+  "round-number-levels": [
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3d-market-profile-boswaves",
+      "title": "3d Market Profile Boswaves Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "4h-15m-alignment-trend-candles",
+      "title": "4h 15m Alignment Trend Candles Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "rounding-bottom-top": [
     {
       "slug": "bollinger-bands-macd-combo",
@@ -31447,14 +31473,14 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
-      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "advance-range-detector",
-      "title": "Advance Range Detector Review \u2014 Trend Indicator",
+      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
+      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
       "rating": 4,
       "score": 5.0
     }
@@ -31639,6 +31665,32 @@
       "title": "Accumulation Swing Index Review \u2014 Trend Indicator",
       "rating": 3,
       "score": 8.0
+    }
+  ],
+  "sessions-liquidity-thesilentedgefx": [
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
+      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "aj-ict-smc",
+      "title": "Aj ICT SMC Review \u2014 Market Structure Indicator",
+      "rating": 4,
+      "score": 9.0
     }
   ],
   "sessions-opening-levels-and-day-separators": [
@@ -34732,7 +34784,7 @@
       "slug": "center-of-gravity-cog-oscillator",
       "title": "Center Of Gravity Cog Oscillator Review \u2014 Momentum Indicator",
       "rating": 4,
-      "score": 13.5
+      "score": 13.6
     }
   ],
   "strong-gold-signals": [
@@ -35226,7 +35278,7 @@
       "slug": "breakout-signals-donchian-200-ema-volume-atr-easierstoc",
       "title": "Breakout Signals Donchian 200 EMA Volume ATR Easierstoc Review",
       "rating": 4,
-      "score": 10.5
+      "score": 10.6
     }
   ],
   "supertrend-fibonacci-ote-grid-bands": [
@@ -37595,6 +37647,32 @@
       "score": 9.0
     }
   ],
+  "trend-reversal-targets-boswaves": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "4h-15m-alignment-trend-candles",
+      "title": "4h 15m Alignment Trend Candles Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "absorption-detection",
+      "title": "Absorption Detection Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "trend-strength-index": [
     {
       "slug": "a-l-p-h-a-x-surge",
@@ -39751,6 +39829,32 @@
       "title": "Accumulation Distribution Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 8.0
+    }
+  ],
+  "volume-clock-trend": [
+    {
+      "slug": "1-trendline-strategy",
+      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-surge",
+      "title": "Alphax Surge Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "absorption-detection",
+      "title": "Absorption Detection Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 5.0
     }
   ],
   "volume-cluster-analysis": [
