@@ -1,18 +1,18 @@
 ---
 {
   "title": "EMA \u2014 ETH Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "+9.6%"
+      "value": "+8.2%"
     },
     {
       "label": "CAGR",
-      "value": "1.8%"
+      "value": "1.6%"
     },
     {
       "label": "Sharpe Ratio",
@@ -28,7 +28,7 @@
     },
     {
       "label": "Profit Factor",
-      "value": "1.07"
+      "value": "1.06"
     },
     {
       "label": "Total Trades",
@@ -42,7 +42,7 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-17.2%",
+      "return_pct": "-15.5%",
       "trades": "0",
       "win_rate_pct": "37.0%"
     },
@@ -72,7 +72,7 @@
     },
     {
       "year": "2026",
-      "return_pct": "-44.3%",
+      "return_pct": "-48.2%",
       "trades": "5",
       "win_rate_pct": "37.0%"
     }
@@ -109,7 +109,7 @@ On ETH, the EMA acts as a trend filter. It won't catch every exact bottom, but i
 
 ## 5-Year Performance on ETH
 
-Over five years (2021-11-29 → 2026-11-27), the EMA Ribbon delivered a **+9.6% total return** on ETH-USD, compounding at **1.8% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the EMA Ribbon delivered a **+8.2% total return** on ETH-USD, compounding at **1.6% annually**. 
 
 At **0.10**, the EMA earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
@@ -122,14 +122,14 @@ The catch? A **52.6% max drawdown**. At some point during this 5-year run, you'd
 | Sharpe Ratio | 0.10 | ❌ Weak |
 | Max Drawdown | 52.6% | ⚠️ Significant |
 | Win Rate | 37.0% | ❌ Low — relies on outsized wins |
-| Profit Factor | 1.07 | ⚠️ Marginal |
+| Profit Factor | 1.06 | ⚠️ Marginal |
 | Trades/Year | ~27 total | Selective — not overtrading |
 
-The **profit factor of 1.07** tells the real story: when the EMA fires, the winning signals are larger than the losing ones. Combined with a 37.0% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 1.06** tells the real story: when the EMA fires, the winning signals are larger than the losing ones. Combined with a 37.0% win rate, this requires careful position sizing to be profitable.
 
 ## Does the EMA Ribbon Work on ETH?
 
-The ema ribbon struggled to generate meaningful edge on ETH over this 5-year period. With a **0.10 Sharpe ratio** and **1.07 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The ema ribbon struggled to generate meaningful edge on ETH over this 5-year period. With a **0.10 Sharpe ratio** and **1.06 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the EMA is useless — it may work better on different assets, timeframes, or when combined with other filters. But on ETH with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -149,6 +149,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![EMA Ribbon — Trade Signals on ETH-USD](/backtests/ema-ribbon-eth-usd-trades.png)

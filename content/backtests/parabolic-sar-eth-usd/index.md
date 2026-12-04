@@ -1,38 +1,38 @@
 ---
 {
   "title": "SAR \u2014 ETH Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "-73.4%"
+      "value": "-69.0%"
     },
     {
       "label": "CAGR",
-      "value": "-23.3%"
+      "value": "-20.9%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "-0.63"
+      "value": "-0.64"
     },
     {
       "label": "Max Drawdown",
-      "value": "76.1%"
+      "value": "72.0%"
     },
     {
       "label": "Win Rate",
-      "value": "30.7%"
+      "value": "31.6%"
     },
     {
       "label": "Profit Factor",
-      "value": "0.63"
+      "value": "0.68"
     },
     {
       "label": "Total Trades",
-      "value": "75"
+      "value": "76"
     },
     {
       "label": "Avg Trade",
@@ -42,39 +42,39 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-17.2%",
-      "trades": "1",
-      "win_rate_pct": "30.7%"
+      "return_pct": "-15.5%",
+      "trades": "2",
+      "win_rate_pct": "31.6%"
     },
     {
       "year": "2022",
       "return_pct": "-68.3%",
       "trades": "14",
-      "win_rate_pct": "30.7%"
+      "win_rate_pct": "31.6%"
     },
     {
       "year": "2023",
       "return_pct": "+90.0%",
       "trades": "14",
-      "win_rate_pct": "30.7%"
+      "win_rate_pct": "31.6%"
     },
     {
       "year": "2024",
       "return_pct": "+41.7%",
       "trades": "16",
-      "win_rate_pct": "30.7%"
+      "win_rate_pct": "31.6%"
     },
     {
       "year": "2025",
       "return_pct": "-11.5%",
       "trades": "17",
-      "win_rate_pct": "30.7%"
+      "win_rate_pct": "31.6%"
     },
     {
       "year": "2026",
-      "return_pct": "-44.3%",
+      "return_pct": "-48.2%",
       "trades": "13",
-      "win_rate_pct": "30.7%"
+      "win_rate_pct": "31.6%"
     }
   ],
   "cta_headline": "Trade Crypto on OKX \u2014 0.08% Spot Fees",
@@ -92,8 +92,8 @@
       "url": "/reviews/ease-of-movement/"
     },
     {
-      "title": "ema cross signal review \u2014 trend indicator",
-      "url": "/reviews/ema-cross-signal/"
+      "title": "adaptive chandelier stop pullback signals afd review",
+      "url": "/reviews/adaptive-chandelier-stop-pullback-signals-afd/"
     }
   ]
 }
@@ -109,27 +109,27 @@ On ETH, the SAR acts as a trend filter. It won't catch every exact bottom, but i
 
 ## 5-Year Performance on ETH
 
-Over five years (2021-11-29 → 2026-11-27), the Parabolic SAR delivered a **-73.4% total return** on ETH-USD, compounding at **-23.3% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Parabolic SAR delivered a **-69.0% total return** on ETH-USD, compounding at **-20.9% annually**. 
 
-At **-0.63**, the SAR earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **-0.64**, the SAR earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
-The catch? A **76.1% max drawdown**. At some point during this 5-year run, you'd have been down nearly 76% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
+The catch? A **72.0% max drawdown**. At some point during this 5-year run, you'd have been down nearly 72% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
 ## Risk Assessment
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | -0.63 | ❌ Weak |
-| Max Drawdown | 76.1% | ⚠️ Significant |
-| Win Rate | 30.7% | ❌ Low — relies on outsized wins |
-| Profit Factor | 0.63 | ❌ Unprofitable |
-| Trades/Year | ~75 total | Active |
+| Sharpe Ratio | -0.64 | ❌ Weak |
+| Max Drawdown | 72.0% | ⚠️ Significant |
+| Win Rate | 31.6% | ❌ Low — relies on outsized wins |
+| Profit Factor | 0.68 | ❌ Unprofitable |
+| Trades/Year | ~76 total | Active |
 
-The **profit factor of 0.63** tells the real story: when the SAR fires, the winning signals don't outweigh the losers. Combined with a 30.7% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 0.68** tells the real story: when the SAR fires, the winning signals don't outweigh the losers. Combined with a 31.6% win rate, this requires careful position sizing to be profitable.
 
 ## Does the Parabolic SAR Work on ETH?
 
-The parabolic sar struggled to generate meaningful edge on ETH over this 5-year period. With a **-0.63 Sharpe ratio** and **0.63 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The parabolic sar struggled to generate meaningful edge on ETH over this 5-year period. With a **-0.64 Sharpe ratio** and **0.68 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the SAR is useless — it may work better on different assets, timeframes, or when combined with other filters. But on ETH with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -149,6 +149,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Parabolic SAR — Trade Signals on ETH-USD](/backtests/parabolic-sar-eth-usd-trades.png)

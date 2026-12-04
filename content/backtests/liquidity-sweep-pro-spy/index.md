@@ -1,22 +1,22 @@
 ---
 {
   "title": "Sweep \u2014 SPY Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "-5.0%"
+      "value": "-5.4%"
     },
     {
       "label": "CAGR",
-      "value": "-1.0%"
+      "value": "-1.1%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "-0.25"
+      "value": "-0.26"
     },
     {
       "label": "Max Drawdown",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Win Rate",
-      "value": "36.1%"
+      "value": "35.8%"
     },
     {
       "label": "Profit Factor",
@@ -32,7 +32,7 @@
     },
     {
       "label": "Total Trades",
-      "value": "108"
+      "value": "109"
     },
     {
       "label": "Avg Trade",
@@ -42,39 +42,39 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "+2.6%",
+      "return_pct": "+3.9%",
       "trades": "1",
-      "win_rate_pct": "36.1%"
+      "win_rate_pct": "35.8%"
     },
     {
       "year": "2022",
       "return_pct": "-18.6%",
       "trades": "22",
-      "win_rate_pct": "36.1%"
+      "win_rate_pct": "35.8%"
     },
     {
       "year": "2023",
       "return_pct": "+26.7%",
       "trades": "20",
-      "win_rate_pct": "36.1%"
+      "win_rate_pct": "35.8%"
     },
     {
       "year": "2024",
       "return_pct": "+25.6%",
       "trades": "24",
-      "win_rate_pct": "36.1%"
+      "win_rate_pct": "35.8%"
     },
     {
       "year": "2025",
       "return_pct": "+18.0%",
       "trades": "22",
-      "win_rate_pct": "36.1%"
+      "win_rate_pct": "35.8%"
     },
     {
       "year": "2026",
-      "return_pct": "+7.4%",
-      "trades": "19",
-      "win_rate_pct": "36.1%"
+      "return_pct": "+7.5%",
+      "trades": "20",
+      "win_rate_pct": "35.8%"
     }
   ],
   "cta_headline": "Trade Stocks on Moomoo \u2014 Commission-Free",
@@ -109,9 +109,9 @@ On SPY, the Sweep acts as a trend filter. It won't catch every exact bottom, but
 
 ## 5-Year Performance on SPY
 
-Over five years (2021-11-29 → 2026-11-27), the Liquidity Sweep Pro delivered a **-5.0% total return** on SPY, compounding at **-1.0% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Liquidity Sweep Pro delivered a **-5.4% total return** on SPY, compounding at **-1.1% annually**. 
 
-At **-0.25**, the Sweep earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **-0.26**, the Sweep earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
 The catch? A **22.5% max drawdown**. At some point during this 5-year run, you'd have been down nearly 22% from peak equity. That's significant territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
@@ -119,17 +119,17 @@ The catch? A **22.5% max drawdown**. At some point during this 5-year run, you'd
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | -0.25 | ❌ Weak |
+| Sharpe Ratio | -0.26 | ❌ Weak |
 | Max Drawdown | 22.5% | ⚠️ Moderate |
-| Win Rate | 36.1% | ❌ Low — relies on outsized wins |
+| Win Rate | 35.8% | ❌ Low — relies on outsized wins |
 | Profit Factor | 0.94 | ❌ Unprofitable |
-| Trades/Year | ~108 total | Active |
+| Trades/Year | ~109 total | Active |
 
-The **profit factor of 0.94** tells the real story: when the Sweep fires, the winning signals don't outweigh the losers. Combined with a 36.1% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 0.94** tells the real story: when the Sweep fires, the winning signals don't outweigh the losers. Combined with a 35.8% win rate, this requires careful position sizing to be profitable.
 
 ## Does the Liquidity Sweep Pro Work on SPY?
 
-The liquidity sweep pro struggled to generate meaningful edge on SPY over this 5-year period. With a **-0.25 Sharpe ratio** and **0.94 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The liquidity sweep pro struggled to generate meaningful edge on SPY over this 5-year period. With a **-0.26 Sharpe ratio** and **0.94 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the Sweep is useless — it may work better on different assets, timeframes, or when combined with other filters. But on SPY with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -149,6 +149,6 @@ Access US markets with zero commissions and professional-grade charting tools.
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Liquidity Sweep Pro — Trade Signals on SPY](/backtests/liquidity-sweep-pro-spy-trades.png)

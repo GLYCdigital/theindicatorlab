@@ -1,22 +1,22 @@
 ---
 {
   "title": "Sweep \u2014 EURUSD Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "-26.9%"
+      "value": "-26.7%"
     },
     {
       "label": "CAGR",
-      "value": "-6.1%"
+      "value": "-6.0%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "-2.29"
+      "value": "-2.21"
     },
     {
       "label": "Max Drawdown",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Win Rate",
-      "value": "29.0%"
+      "value": "28.6%"
     },
     {
       "label": "Profit Factor",
@@ -32,7 +32,7 @@
     },
     {
       "label": "Total Trades",
-      "value": "107"
+      "value": "105"
     },
     {
       "label": "Avg Trade",
@@ -42,39 +42,39 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "+0.3%",
-      "trades": "3",
-      "win_rate_pct": "29.0%"
+      "return_pct": "+0.2%",
+      "trades": "1",
+      "win_rate_pct": "28.6%"
     },
     {
       "year": "2022",
       "return_pct": "-6.3%",
       "trades": "25",
-      "win_rate_pct": "29.0%"
+      "win_rate_pct": "28.6%"
     },
     {
       "year": "2023",
       "return_pct": "+3.3%",
       "trades": "22",
-      "win_rate_pct": "29.0%"
+      "win_rate_pct": "28.6%"
     },
     {
       "year": "2024",
       "return_pct": "-5.9%",
       "trades": "18",
-      "win_rate_pct": "29.0%"
+      "win_rate_pct": "28.6%"
     },
     {
       "year": "2025",
       "return_pct": "+13.5%",
       "trades": "22",
-      "win_rate_pct": "29.0%"
+      "win_rate_pct": "28.6%"
     },
     {
       "year": "2026",
-      "return_pct": "-6.9%",
+      "return_pct": "-7.8%",
       "trades": "17",
-      "win_rate_pct": "29.0%"
+      "win_rate_pct": "28.6%"
     }
   ],
   "cta_headline": "Trade Forex with TradingView Pro",
@@ -109,9 +109,9 @@ On EURUSD, the Sweep acts as a trend filter. It won't catch every exact bottom, 
 
 ## 5-Year Performance on EURUSD
 
-Over five years (2021-11-29 → 2026-11-27), the Liquidity Sweep Pro delivered a **-26.9% total return** on EURUSD=X, compounding at **-6.1% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Liquidity Sweep Pro delivered a **-26.7% total return** on EURUSD=X, compounding at **-6.0% annually**. 
 
-At **-2.29**, the Sweep earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **-2.21**, the Sweep earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
 The catch? A **27.1% max drawdown**. At some point during this 5-year run, you'd have been down nearly 27% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
@@ -119,17 +119,17 @@ The catch? A **27.1% max drawdown**. At some point during this 5-year run, you'd
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | -2.29 | ❌ Weak |
+| Sharpe Ratio | -2.21 | ❌ Weak |
 | Max Drawdown | 27.1% | ⚠️ Moderate |
-| Win Rate | 29.0% | ❌ Low — relies on outsized wins |
+| Win Rate | 28.6% | ❌ Low — relies on outsized wins |
 | Profit Factor | 0.44 | ❌ Unprofitable |
-| Trades/Year | ~107 total | Active |
+| Trades/Year | ~105 total | Active |
 
-The **profit factor of 0.44** tells the real story: when the Sweep fires, the winning signals don't outweigh the losers. Combined with a 29.0% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 0.44** tells the real story: when the Sweep fires, the winning signals don't outweigh the losers. Combined with a 28.6% win rate, this requires careful position sizing to be profitable.
 
 ## Does the Liquidity Sweep Pro Work on EURUSD?
 
-The liquidity sweep pro struggled to generate meaningful edge on EURUSD over this 5-year period. With a **-2.29 Sharpe ratio** and **0.44 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The liquidity sweep pro struggled to generate meaningful edge on EURUSD over this 5-year period. With a **-2.21 Sharpe ratio** and **0.44 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the Sweep is useless — it may work better on different assets, timeframes, or when combined with other filters. But on EURUSD with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -149,6 +149,6 @@ Execute directly from charts with integrated broker connections and real-time da
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Liquidity Sweep Pro — Trade Signals on EURUSD=X](/backtests/liquidity-sweep-pro-eurusd-trades.png)

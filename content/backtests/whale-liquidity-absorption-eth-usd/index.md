@@ -1,22 +1,22 @@
 ---
 {
   "title": "Volume \u2014 ETH Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "+61.9%"
+      "value": "+56.2%"
     },
     {
       "label": "CAGR",
-      "value": "10.1%"
+      "value": "9.3%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "0.74"
+      "value": "0.66"
     },
     {
       "label": "Max Drawdown",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Win Rate",
-      "value": "56.7%"
+      "value": "54.8%"
     },
     {
       "label": "Profit Factor",
@@ -32,7 +32,7 @@
     },
     {
       "label": "Total Trades",
-      "value": "30"
+      "value": "31"
     },
     {
       "label": "Avg Trade",
@@ -42,39 +42,39 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-17.2%",
+      "return_pct": "-15.5%",
       "trades": "0",
-      "win_rate_pct": "56.7%"
+      "win_rate_pct": "54.8%"
     },
     {
       "year": "2022",
       "return_pct": "-68.3%",
       "trades": "6",
-      "win_rate_pct": "56.7%"
+      "win_rate_pct": "54.8%"
     },
     {
       "year": "2023",
       "return_pct": "+90.0%",
       "trades": "6",
-      "win_rate_pct": "56.7%"
+      "win_rate_pct": "54.8%"
     },
     {
       "year": "2024",
       "return_pct": "+41.7%",
       "trades": "9",
-      "win_rate_pct": "56.7%"
+      "win_rate_pct": "54.8%"
     },
     {
       "year": "2025",
       "return_pct": "-11.5%",
       "trades": "7",
-      "win_rate_pct": "56.7%"
+      "win_rate_pct": "54.8%"
     },
     {
       "year": "2026",
-      "return_pct": "-44.3%",
-      "trades": "2",
-      "win_rate_pct": "56.7%"
+      "return_pct": "-48.2%",
+      "trades": "3",
+      "win_rate_pct": "54.8%"
     }
   ],
   "cta_headline": "Trade Crypto on OKX \u2014 0.08% Spot Fees",
@@ -109,9 +109,9 @@ On ETH, the Volume acts as a trend filter. It won't catch every exact bottom, bu
 
 ## 5-Year Performance on ETH
 
-Over five years (2021-11-29 → 2026-11-27), the Whale Liquidity / Absorption Profile delivered a **+61.9% total return** on ETH-USD, compounding at **10.1% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Whale Liquidity / Absorption Profile delivered a **+56.2% total return** on ETH-USD, compounding at **9.3% annually**. 
 
-At **0.74**, the Volume earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **0.66**, the Volume earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
 The catch? A **20.5% max drawdown**. At some point during this 5-year run, you'd have been down nearly 20% from peak equity. That's significant territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
@@ -119,19 +119,19 @@ The catch? A **20.5% max drawdown**. At some point during this 5-year run, you'd
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | 0.74 | ⚠️ Moderate |
+| Sharpe Ratio | 0.66 | ⚠️ Moderate |
 | Max Drawdown | 20.5% | ⚠️ Moderate |
-| Win Rate | 56.7% | ✅ Strong |
+| Win Rate | 54.8% | ⚠️ Below average |
 | Profit Factor | 2.43 | ✅ Excellent |
-| Trades/Year | ~30 total | Selective — not overtrading |
+| Trades/Year | ~31 total | Active |
 
-The **profit factor of 2.43** tells the real story: when the Volume fires, the winning signals are larger than the losing ones. Combined with a 56.7% win rate, this is a mathematically sound edge.
+The **profit factor of 2.43** tells the real story: when the Volume fires, the winning signals are larger than the losing ones. Combined with a 54.8% win rate, this is a mathematically sound edge.
 
 ## Does the Whale Liquidity / Absorption Profile Work on ETH?
 
-The whale liquidity / absorption profile shows moderate edge on ETH — **0.74 Sharpe, 2.43 profit factor** over 30 trades. It's not a home run, but it's also not random.
+The whale liquidity / absorption profile shows moderate edge on ETH — **0.66 Sharpe, 2.43 profit factor** over 31 trades. It's not a home run, but it's also not random.
 
-The 56.7% win rate means you'll be wrong more than half the time. The profit factor above 1.0 means your wins are bigger than your losses, which is what keeps you profitable.
+The 54.8% win rate means you'll be wrong more than half the time. The profit factor above 1.0 means your wins are bigger than your losses, which is what keeps you profitable.
 
 Our take: usable as a confirmation tool, but not as a standalone system on ETH. Combine with trend filters or volume confirmation for better results.
 
@@ -158,6 +158,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Whale Liquidity / Absorption Profile — Trade Signals on ETH-USD](/backtests/whale-liquidity-absorption-eth-usd-trades.png)

@@ -1,80 +1,80 @@
 ---
 {
   "title": "Ichimoku \u2014 QQQ Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "+55.1%"
+      "value": "+66.4%"
     },
     {
       "label": "CAGR",
-      "value": "9.2%"
+      "value": "10.7%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "0.50"
+      "value": "0.68"
     },
     {
       "label": "Max Drawdown",
-      "value": "18.0%"
+      "value": "14.3%"
     },
     {
       "label": "Win Rate",
-      "value": "40.0%"
+      "value": "42.1%"
     },
     {
       "label": "Profit Factor",
-      "value": "2.15"
+      "value": "2.51"
     },
     {
       "label": "Total Trades",
-      "value": "20"
+      "value": "19"
     },
     {
       "label": "Avg Trade",
-      "value": "57 days"
+      "value": "59 days"
     }
   ],
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-0.3%",
+      "return_pct": "+3.1%",
       "trades": "0",
-      "win_rate_pct": "40.0%"
+      "win_rate_pct": "42.1%"
     },
     {
       "year": "2022",
       "return_pct": "-33.2%",
-      "trades": "4",
-      "win_rate_pct": "40.0%"
+      "trades": "3",
+      "win_rate_pct": "42.1%"
     },
     {
       "year": "2023",
       "return_pct": "+55.9%",
       "trades": "5",
-      "win_rate_pct": "40.0%"
+      "win_rate_pct": "42.1%"
     },
     {
       "year": "2024",
       "return_pct": "+27.7%",
       "trades": "3",
-      "win_rate_pct": "40.0%"
+      "win_rate_pct": "42.1%"
     },
     {
       "year": "2025",
       "return_pct": "+21.0%",
       "trades": "4",
-      "win_rate_pct": "40.0%"
+      "win_rate_pct": "42.1%"
     },
     {
       "year": "2026",
-      "return_pct": "+6.5%",
+      "return_pct": "+7.3%",
       "trades": "4",
-      "win_rate_pct": "40.0%"
+      "win_rate_pct": "42.1%"
     }
   ],
   "cta_headline": "Trade Stocks on Moomoo \u2014 Commission-Free",
@@ -109,29 +109,29 @@ On QQQ, the Ichimoku acts as a trend filter. It won't catch every exact bottom, 
 
 ## 5-Year Performance on QQQ
 
-Over five years (2021-11-29 → 2026-11-27), the Ichimoku Cloud delivered a **+55.1% total return** on QQQ, compounding at **9.2% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Ichimoku Cloud delivered a **+66.4% total return** on QQQ, compounding at **10.7% annually**. 
 
-At **0.50**, the Ichimoku earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **0.68**, the Ichimoku earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
-The catch? A **18.0% max drawdown**. At some point during this 5-year run, you'd have been down nearly 18% from peak equity. That's significant territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
+The catch? A **14.3% max drawdown**. At some point during this 5-year run, you'd have been down nearly 14% from peak equity. That's significant territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
 ## Risk Assessment
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | 0.50 | ❌ Weak |
-| Max Drawdown | 18.0% | ⚠️ Moderate |
-| Win Rate | 40.0% | ❌ Low — relies on outsized wins |
-| Profit Factor | 2.15 | ✅ Excellent |
-| Trades/Year | ~20 total | Selective — not overtrading |
+| Sharpe Ratio | 0.68 | ⚠️ Moderate |
+| Max Drawdown | 14.3% | ✅ Low |
+| Win Rate | 42.1% | ⚠️ Below average |
+| Profit Factor | 2.51 | ✅ Excellent |
+| Trades/Year | ~19 total | Selective — not overtrading |
 
-The **profit factor of 2.15** tells the real story: when the Ichimoku fires, the winning signals are larger than the losing ones. Combined with a 40.0% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 2.51** tells the real story: when the Ichimoku fires, the winning signals are larger than the losing ones. Combined with a 42.1% win rate, this requires careful position sizing to be profitable.
 
 ## Does the Ichimoku Cloud Work on QQQ?
 
-The ichimoku cloud shows moderate edge on QQQ — **0.50 Sharpe, 2.15 profit factor** over 20 trades. It's not a home run, but it's also not random.
+The ichimoku cloud shows moderate edge on QQQ — **0.68 Sharpe, 2.51 profit factor** over 19 trades. It's not a home run, but it's also not random.
 
-The 40.0% win rate means you'll be wrong more than half the time. The profit factor above 1.0 means your wins are bigger than your losses, which is what keeps you profitable.
+The 42.1% win rate means you'll be wrong more than half the time. The profit factor above 1.0 means your wins are bigger than your losses, which is what keeps you profitable.
 
 Our take: usable as a confirmation tool, but not as a standalone system on QQQ. Combine with trend filters or volume confirmation for better results.
 
@@ -149,6 +149,6 @@ Access US markets with zero commissions and professional-grade charting tools.
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Ichimoku Cloud — Trade Signals on QQQ](/backtests/ichimoku-cloud-qqq-trades.png)

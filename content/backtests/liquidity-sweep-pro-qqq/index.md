@@ -1,26 +1,26 @@
 ---
 {
   "title": "Sweep \u2014 QQQ Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "-3.4%"
+      "value": "+0.2%"
     },
     {
       "label": "CAGR",
-      "value": "-0.7%"
+      "value": "0.0%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "-0.04"
+      "value": "-0.01"
     },
     {
       "label": "Max Drawdown",
-      "value": "33.1%"
+      "value": "32.0%"
     },
     {
       "label": "Win Rate",
@@ -28,7 +28,7 @@
     },
     {
       "label": "Profit Factor",
-      "value": "0.97"
+      "value": "1.00"
     },
     {
       "label": "Total Trades",
@@ -42,8 +42,8 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-0.3%",
-      "trades": "2",
+      "return_pct": "+3.1%",
+      "trades": "1",
       "win_rate_pct": "37.9%"
     },
     {
@@ -72,8 +72,8 @@
     },
     {
       "year": "2026",
-      "return_pct": "+6.5%",
-      "trades": "20",
+      "return_pct": "+7.3%",
+      "trades": "21",
       "win_rate_pct": "37.9%"
     }
   ],
@@ -109,27 +109,27 @@ On QQQ, the Sweep acts as a trend filter. It won't catch every exact bottom, but
 
 ## 5-Year Performance on QQQ
 
-Over five years (2021-11-29 → 2026-11-27), the Liquidity Sweep Pro delivered a **-3.4% total return** on QQQ, compounding at **-0.7% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Liquidity Sweep Pro delivered a **+0.2% total return** on QQQ, compounding at **0.0% annually**. 
 
-At **-0.04**, the Sweep earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **-0.01**, the Sweep earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
-The catch? A **33.1% max drawdown**. At some point during this 5-year run, you'd have been down nearly 33% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
+The catch? A **32.0% max drawdown**. At some point during this 5-year run, you'd have been down nearly 32% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
 ## Risk Assessment
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | -0.04 | ❌ Weak |
-| Max Drawdown | 33.1% | ⚠️ Significant |
+| Sharpe Ratio | -0.01 | ❌ Weak |
+| Max Drawdown | 32.0% | ⚠️ Significant |
 | Win Rate | 37.9% | ❌ Low — relies on outsized wins |
-| Profit Factor | 0.97 | ❌ Unprofitable |
+| Profit Factor | 1.00 | ❌ Unprofitable |
 | Trades/Year | ~103 total | Active |
 
-The **profit factor of 0.97** tells the real story: when the Sweep fires, the winning signals don't outweigh the losers. Combined with a 37.9% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 1.00** tells the real story: when the Sweep fires, the winning signals don't outweigh the losers. Combined with a 37.9% win rate, this requires careful position sizing to be profitable.
 
 ## Does the Liquidity Sweep Pro Work on QQQ?
 
-The liquidity sweep pro struggled to generate meaningful edge on QQQ over this 5-year period. With a **-0.04 Sharpe ratio** and **0.97 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The liquidity sweep pro struggled to generate meaningful edge on QQQ over this 5-year period. With a **-0.01 Sharpe ratio** and **1.00 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the Sweep is useless — it may work better on different assets, timeframes, or when combined with other filters. But on QQQ with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -149,6 +149,6 @@ Access US markets with zero commissions and professional-grade charting tools.
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Liquidity Sweep Pro — Trade Signals on QQQ](/backtests/liquidity-sweep-pro-qqq-trades.png)

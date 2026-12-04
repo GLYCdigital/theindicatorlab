@@ -1,26 +1,26 @@
 ---
 {
   "title": "Fisher \u2014 ETH Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "-77.8%"
+      "value": "-76.0%"
     },
     {
       "label": "CAGR",
-      "value": "-26.0%"
+      "value": "-24.8%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "-1.26"
+      "value": "-1.05"
     },
     {
       "label": "Max Drawdown",
-      "value": "78.4%"
+      "value": "77.5%"
     },
     {
       "label": "Win Rate",
@@ -28,7 +28,7 @@
     },
     {
       "label": "Profit Factor",
-      "value": "0.78"
+      "value": "0.81"
     },
     {
       "label": "Total Trades",
@@ -42,8 +42,8 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-17.2%",
-      "trades": "3",
+      "return_pct": "-15.5%",
+      "trades": "1",
       "win_rate_pct": "32.9%"
     },
     {
@@ -72,8 +72,8 @@
     },
     {
       "year": "2026",
-      "return_pct": "-44.3%",
-      "trades": "60",
+      "return_pct": "-48.2%",
+      "trades": "62",
       "win_rate_pct": "32.9%"
     }
   ],
@@ -109,27 +109,27 @@ On ETH, the Fisher acts as a trend filter. It won't catch every exact bottom, bu
 
 ## 5-Year Performance on ETH
 
-Over five years (2021-11-29 → 2026-11-27), the Fisher Transform MTF Divergence delivered a **-77.8% total return** on ETH-USD, compounding at **-26.0% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Fisher Transform MTF Divergence delivered a **-76.0% total return** on ETH-USD, compounding at **-24.8% annually**. 
 
-At **-1.26**, the Fisher earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **-1.05**, the Fisher earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
-The catch? A **78.4% max drawdown**. At some point during this 5-year run, you'd have been down nearly 78% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
+The catch? A **77.5% max drawdown**. At some point during this 5-year run, you'd have been down nearly 78% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
 ## Risk Assessment
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | -1.26 | ❌ Weak |
-| Max Drawdown | 78.4% | ⚠️ Significant |
+| Sharpe Ratio | -1.05 | ❌ Weak |
+| Max Drawdown | 77.5% | ⚠️ Significant |
 | Win Rate | 32.9% | ❌ Low — relies on outsized wins |
-| Profit Factor | 0.78 | ❌ Unprofitable |
+| Profit Factor | 0.81 | ❌ Unprofitable |
 | Trades/Year | ~337 total | Active |
 
-The **profit factor of 0.78** tells the real story: when the Fisher fires, the winning signals don't outweigh the losers. Combined with a 32.9% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 0.81** tells the real story: when the Fisher fires, the winning signals don't outweigh the losers. Combined with a 32.9% win rate, this requires careful position sizing to be profitable.
 
 ## Does the Fisher Transform MTF Divergence Work on ETH?
 
-The fisher transform mtf divergence struggled to generate meaningful edge on ETH over this 5-year period. With a **-1.26 Sharpe ratio** and **0.78 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The fisher transform mtf divergence struggled to generate meaningful edge on ETH over this 5-year period. With a **-1.05 Sharpe ratio** and **0.81 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the Fisher is useless — it may work better on different assets, timeframes, or when combined with other filters. But on ETH with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -158,6 +158,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Fisher Transform MTF Divergence — Trade Signals on ETH-USD](/backtests/fisher-transform-mtf-divergence-eth-usd-trades.png)

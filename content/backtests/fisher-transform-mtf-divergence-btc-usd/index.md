@@ -1,22 +1,22 @@
 ---
 {
   "title": "Fisher \u2014 BTC Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "+1.8%"
+      "value": "+9.8%"
     },
     {
       "label": "CAGR",
-      "value": "0.4%"
+      "value": "1.9%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "0.12"
+      "value": "0.16"
     },
     {
       "label": "Max Drawdown",
@@ -24,15 +24,15 @@
     },
     {
       "label": "Win Rate",
-      "value": "31.7%"
+      "value": "31.9%"
     },
     {
       "label": "Profit Factor",
-      "value": "1.00"
+      "value": "1.02"
     },
     {
       "label": "Total Trades",
-      "value": "341"
+      "value": "339"
     },
     {
       "label": "Avg Trade",
@@ -42,39 +42,39 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-19.9%",
-      "trades": "5",
-      "win_rate_pct": "31.7%"
+      "return_pct": "-8.5%",
+      "trades": "2",
+      "win_rate_pct": "31.9%"
     },
     {
       "year": "2022",
       "return_pct": "-65.3%",
       "trades": "63",
-      "win_rate_pct": "31.7%"
+      "win_rate_pct": "31.9%"
     },
     {
       "year": "2023",
       "return_pct": "+154.2%",
       "trades": "76",
-      "win_rate_pct": "31.7%"
+      "win_rate_pct": "31.9%"
     },
     {
       "year": "2024",
       "return_pct": "+111.5%",
       "trades": "68",
-      "win_rate_pct": "31.7%"
+      "win_rate_pct": "31.9%"
     },
     {
       "year": "2025",
       "return_pct": "-7.3%",
       "trades": "70",
-      "win_rate_pct": "31.7%"
+      "win_rate_pct": "31.9%"
     },
     {
       "year": "2026",
-      "return_pct": "-32.5%",
-      "trades": "59",
-      "win_rate_pct": "31.7%"
+      "return_pct": "-43.5%",
+      "trades": "60",
+      "win_rate_pct": "31.9%"
     }
   ],
   "cta_headline": "Trade Crypto on OKX \u2014 0.08% Spot Fees",
@@ -109,9 +109,9 @@ On BTC, the Fisher acts as a trend filter. It won't catch every exact bottom, bu
 
 ## 5-Year Performance on BTC
 
-Over five years (2021-11-29 → 2026-11-27), the Fisher Transform MTF Divergence delivered a **+1.8% total return** on BTC-USD, compounding at **0.4% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Fisher Transform MTF Divergence delivered a **+9.8% total return** on BTC-USD, compounding at **1.9% annually**. 
 
-At **0.12**, the Fisher earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **0.16**, the Fisher earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
 The catch? A **46.2% max drawdown**. At some point during this 5-year run, you'd have been down nearly 46% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
@@ -119,17 +119,17 @@ The catch? A **46.2% max drawdown**. At some point during this 5-year run, you'd
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | 0.12 | ❌ Weak |
+| Sharpe Ratio | 0.16 | ❌ Weak |
 | Max Drawdown | 46.2% | ⚠️ Significant |
-| Win Rate | 31.7% | ❌ Low — relies on outsized wins |
-| Profit Factor | 1.00 | ❌ Unprofitable |
-| Trades/Year | ~341 total | Active |
+| Win Rate | 31.9% | ❌ Low — relies on outsized wins |
+| Profit Factor | 1.02 | ⚠️ Marginal |
+| Trades/Year | ~339 total | Active |
 
-The **profit factor of 1.00** tells the real story: when the Fisher fires, the winning signals don't outweigh the losers. Combined with a 31.7% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 1.02** tells the real story: when the Fisher fires, the winning signals are larger than the losing ones. Combined with a 31.9% win rate, this requires careful position sizing to be profitable.
 
 ## Does the Fisher Transform MTF Divergence Work on BTC?
 
-The fisher transform mtf divergence struggled to generate meaningful edge on BTC over this 5-year period. With a **0.12 Sharpe ratio** and **1.00 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The fisher transform mtf divergence struggled to generate meaningful edge on BTC over this 5-year period. With a **0.16 Sharpe ratio** and **1.02 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the Fisher is useless — it may work better on different assets, timeframes, or when combined with other filters. But on BTC with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -158,6 +158,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Fisher Transform MTF Divergence — Trade Signals on BTC-USD](/backtests/fisher-transform-mtf-divergence-btc-usd-trades.png)

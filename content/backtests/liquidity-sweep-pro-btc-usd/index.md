@@ -1,80 +1,80 @@
 ---
 {
   "title": "Sweep \u2014 BTC Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "-15.7%"
+      "value": "-7.3%"
     },
     {
       "label": "CAGR",
-      "value": "-3.4%"
+      "value": "-1.5%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "0.05"
+      "value": "0.09"
     },
     {
       "label": "Max Drawdown",
-      "value": "55.4%"
+      "value": "52.6%"
     },
     {
       "label": "Win Rate",
-      "value": "25.6%"
+      "value": "25.9%"
     },
     {
       "label": "Profit Factor",
-      "value": "0.93"
+      "value": "0.97"
     },
     {
       "label": "Total Trades",
-      "value": "164"
+      "value": "162"
     },
     {
       "label": "Avg Trade",
-      "value": "5 days"
+      "value": "6 days"
     }
   ],
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-19.9%",
-      "trades": "3",
-      "win_rate_pct": "25.6%"
+      "return_pct": "-8.5%",
+      "trades": "1",
+      "win_rate_pct": "25.9%"
     },
     {
       "year": "2022",
       "return_pct": "-65.3%",
       "trades": "34",
-      "win_rate_pct": "25.6%"
+      "win_rate_pct": "25.9%"
     },
     {
       "year": "2023",
       "return_pct": "+154.2%",
       "trades": "35",
-      "win_rate_pct": "25.6%"
+      "win_rate_pct": "25.9%"
     },
     {
       "year": "2024",
       "return_pct": "+111.5%",
       "trades": "32",
-      "win_rate_pct": "25.6%"
+      "win_rate_pct": "25.9%"
     },
     {
       "year": "2025",
       "return_pct": "-7.3%",
       "trades": "32",
-      "win_rate_pct": "25.6%"
+      "win_rate_pct": "25.9%"
     },
     {
       "year": "2026",
-      "return_pct": "-32.5%",
+      "return_pct": "-43.5%",
       "trades": "28",
-      "win_rate_pct": "25.6%"
+      "win_rate_pct": "25.9%"
     }
   ],
   "cta_headline": "Trade Crypto on OKX \u2014 0.08% Spot Fees",
@@ -109,27 +109,27 @@ On BTC, the Sweep acts as a trend filter. It won't catch every exact bottom, but
 
 ## 5-Year Performance on BTC
 
-Over five years (2021-11-29 → 2026-11-27), the Liquidity Sweep Pro delivered a **-15.7% total return** on BTC-USD, compounding at **-3.4% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Liquidity Sweep Pro delivered a **-7.3% total return** on BTC-USD, compounding at **-1.5% annually**. 
 
-At **0.05**, the Sweep earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **0.09**, the Sweep earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
-The catch? A **55.4% max drawdown**. At some point during this 5-year run, you'd have been down nearly 55% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
+The catch? A **52.6% max drawdown**. At some point during this 5-year run, you'd have been down nearly 53% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
 ## Risk Assessment
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | 0.05 | ❌ Weak |
-| Max Drawdown | 55.4% | ⚠️ Significant |
-| Win Rate | 25.6% | ❌ Low — relies on outsized wins |
-| Profit Factor | 0.93 | ❌ Unprofitable |
-| Trades/Year | ~164 total | Active |
+| Sharpe Ratio | 0.09 | ❌ Weak |
+| Max Drawdown | 52.6% | ⚠️ Significant |
+| Win Rate | 25.9% | ❌ Low — relies on outsized wins |
+| Profit Factor | 0.97 | ❌ Unprofitable |
+| Trades/Year | ~162 total | Active |
 
-The **profit factor of 0.93** tells the real story: when the Sweep fires, the winning signals don't outweigh the losers. Combined with a 25.6% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 0.97** tells the real story: when the Sweep fires, the winning signals don't outweigh the losers. Combined with a 25.9% win rate, this requires careful position sizing to be profitable.
 
 ## Does the Liquidity Sweep Pro Work on BTC?
 
-The liquidity sweep pro struggled to generate meaningful edge on BTC over this 5-year period. With a **0.05 Sharpe ratio** and **0.93 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The liquidity sweep pro struggled to generate meaningful edge on BTC over this 5-year period. With a **0.09 Sharpe ratio** and **0.97 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the Sweep is useless — it may work better on different assets, timeframes, or when combined with other filters. But on BTC with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -149,6 +149,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Liquidity Sweep Pro — Trade Signals on BTC-USD](/backtests/liquidity-sweep-pro-btc-usd-trades.png)

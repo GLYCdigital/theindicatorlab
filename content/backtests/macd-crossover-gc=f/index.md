@@ -1,22 +1,22 @@
 ---
 {
   "title": "MACD \u2014 GC=F Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "+21.2%"
+      "value": "+25.0%"
     },
     {
       "label": "CAGR",
-      "value": "3.9%"
+      "value": "4.6%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "0.17"
+      "value": "0.22"
     },
     {
       "label": "Max Drawdown",
@@ -28,7 +28,7 @@
     },
     {
       "label": "Profit Factor",
-      "value": "1.32"
+      "value": "1.37"
     },
     {
       "label": "Total Trades",
@@ -42,14 +42,14 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "+2.6%",
+      "return_pct": "+2.8%",
       "trades": "0",
       "win_rate_pct": "38.5%"
     },
     {
       "year": "2022",
       "return_pct": "+1.4%",
-      "trades": "10",
+      "trades": "9",
       "win_rate_pct": "38.5%"
     },
     {
@@ -72,8 +72,8 @@
     },
     {
       "year": "2026",
-      "return_pct": "-15.5%",
-      "trades": "8",
+      "return_pct": "-12.5%",
+      "trades": "9",
       "win_rate_pct": "38.5%"
     }
   ],
@@ -109,9 +109,9 @@ On GC=F, the MACD acts as a trend filter. It won't catch every exact bottom, but
 
 ## 5-Year Performance on GC=F
 
-Over five years (2021-11-29 → 2026-11-27), the MACD Crossover delivered a **+21.2% total return** on GC=F, compounding at **3.9% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the MACD Crossover delivered a **+25.0% total return** on GC=F, compounding at **4.6% annually**. 
 
-At **0.17**, the MACD earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **0.22**, the MACD earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
 The catch? A **20.9% max drawdown**. At some point during this 5-year run, you'd have been down nearly 21% from peak equity. That's significant territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
@@ -119,17 +119,17 @@ The catch? A **20.9% max drawdown**. At some point during this 5-year run, you'd
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | 0.17 | ❌ Weak |
+| Sharpe Ratio | 0.22 | ❌ Weak |
 | Max Drawdown | 20.9% | ⚠️ Moderate |
 | Win Rate | 38.5% | ❌ Low — relies on outsized wins |
-| Profit Factor | 1.32 | ⚠️ Marginal |
+| Profit Factor | 1.37 | ⚠️ Marginal |
 | Trades/Year | ~52 total | Active |
 
-The **profit factor of 1.32** tells the real story: when the MACD fires, the winning signals are larger than the losing ones. Combined with a 38.5% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 1.37** tells the real story: when the MACD fires, the winning signals are larger than the losing ones. Combined with a 38.5% win rate, this requires careful position sizing to be profitable.
 
 ## Does the MACD Crossover Work on GC=F?
 
-The macd crossover struggled to generate meaningful edge on GC=F over this 5-year period. With a **0.17 Sharpe ratio** and **1.32 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The macd crossover struggled to generate meaningful edge on GC=F over this 5-year period. With a **0.22 Sharpe ratio** and **1.37 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the MACD is useless — it may work better on different assets, timeframes, or when combined with other filters. But on GC=F with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -149,6 +149,6 @@ Professional charting with integrated broker connections for futures and commodi
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![MACD Crossover — Trade Signals on GC=F](/backtests/macd-crossover-gc=f-trades.png)

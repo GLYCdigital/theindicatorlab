@@ -1,22 +1,22 @@
 ---
 {
   "title": "CVD \u2014 AAPL Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "+36.3%"
+      "value": "+33.0%"
     },
     {
       "label": "CAGR",
-      "value": "6.4%"
+      "value": "5.9%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "0.27"
+      "value": "0.24"
     },
     {
       "label": "Max Drawdown",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Win Rate",
-      "value": "40.7%"
+      "value": "42.6%"
     },
     {
       "label": "Profit Factor",
@@ -42,39 +42,39 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "+10.8%",
+      "return_pct": "+7.4%",
       "trades": "0",
-      "win_rate_pct": "40.7%"
+      "win_rate_pct": "42.6%"
     },
     {
       "year": "2022",
       "return_pct": "-28.2%",
       "trades": "11",
-      "win_rate_pct": "40.7%"
+      "win_rate_pct": "42.6%"
     },
     {
       "year": "2023",
       "return_pct": "+54.8%",
       "trades": "8",
-      "win_rate_pct": "40.7%"
+      "win_rate_pct": "42.6%"
     },
     {
       "year": "2024",
       "return_pct": "+35.6%",
       "trades": "11",
-      "win_rate_pct": "40.7%"
+      "win_rate_pct": "42.6%"
     },
     {
       "year": "2025",
       "return_pct": "+12.0%",
       "trades": "12",
-      "win_rate_pct": "40.7%"
+      "win_rate_pct": "42.6%"
     },
     {
       "year": "2026",
-      "return_pct": "+32.6%",
+      "return_pct": "+28.4%",
       "trades": "12",
-      "win_rate_pct": "40.7%"
+      "win_rate_pct": "42.6%"
     }
   ],
   "cta_headline": "Trade Stocks on Moomoo \u2014 Commission-Free",
@@ -109,9 +109,9 @@ On AAPL, the CVD acts as a trend filter. It won't catch every exact bottom, but 
 
 ## 5-Year Performance on AAPL
 
-Over five years (2021-11-29 → 2026-11-27), the CVD Divergence Alerts delivered a **+36.3% total return** on AAPL, compounding at **6.4% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the CVD Divergence Alerts delivered a **+33.0% total return** on AAPL, compounding at **5.9% annually**. 
 
-At **0.27**, the CVD earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **0.24**, the CVD earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
 The catch? A **26.4% max drawdown**. At some point during this 5-year run, you'd have been down nearly 26% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
@@ -119,17 +119,17 @@ The catch? A **26.4% max drawdown**. At some point during this 5-year run, you'd
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | 0.27 | ❌ Weak |
+| Sharpe Ratio | 0.24 | ❌ Weak |
 | Max Drawdown | 26.4% | ⚠️ Moderate |
-| Win Rate | 40.7% | ⚠️ Below average |
+| Win Rate | 42.6% | ⚠️ Below average |
 | Profit Factor | 1.37 | ⚠️ Marginal |
 | Trades/Year | ~54 total | Active |
 
-The **profit factor of 1.37** tells the real story: when the CVD fires, the winning signals are larger than the losing ones. Combined with a 40.7% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 1.37** tells the real story: when the CVD fires, the winning signals are larger than the losing ones. Combined with a 42.6% win rate, this requires careful position sizing to be profitable.
 
 ## Does the CVD Divergence Alerts Work on AAPL?
 
-The cvd divergence alerts struggled to generate meaningful edge on AAPL over this 5-year period. With a **0.27 Sharpe ratio** and **1.37 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The cvd divergence alerts struggled to generate meaningful edge on AAPL over this 5-year period. With a **0.24 Sharpe ratio** and **1.37 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the CVD is useless — it may work better on different assets, timeframes, or when combined with other filters. But on AAPL with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -158,6 +158,6 @@ Access US markets with zero commissions and professional-grade charting tools.
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![CVD Divergence Alerts — Trade Signals on AAPL](/backtests/cvd-divergence-alerts-aapl-trades.png)

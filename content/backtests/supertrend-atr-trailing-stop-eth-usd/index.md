@@ -1,22 +1,22 @@
 ---
 {
   "title": "SuperTrend \u2014 ETH Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
-      "value": "-65.4%"
+      "value": "-63.4%"
     },
     {
       "label": "CAGR",
-      "value": "-19.1%"
+      "value": "-18.2%"
     },
     {
       "label": "Sharpe Ratio",
-      "value": "-0.87"
+      "value": "-0.79"
     },
     {
       "label": "Max Drawdown",
@@ -24,11 +24,11 @@
     },
     {
       "label": "Win Rate",
-      "value": "35.7%"
+      "value": "35.9%"
     },
     {
       "label": "Profit Factor",
-      "value": "0.88"
+      "value": "0.89"
     },
     {
       "label": "Total Trades",
@@ -42,39 +42,39 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-17.2%",
-      "trades": "7",
-      "win_rate_pct": "35.7%"
+      "return_pct": "-15.5%",
+      "trades": "5",
+      "win_rate_pct": "35.9%"
     },
     {
       "year": "2022",
       "return_pct": "-68.3%",
       "trades": "87",
-      "win_rate_pct": "35.7%"
+      "win_rate_pct": "35.9%"
     },
     {
       "year": "2023",
       "return_pct": "+90.0%",
       "trades": "103",
-      "win_rate_pct": "35.7%"
+      "win_rate_pct": "35.9%"
     },
     {
       "year": "2024",
       "return_pct": "+41.7%",
       "trades": "93",
-      "win_rate_pct": "35.7%"
+      "win_rate_pct": "35.9%"
     },
     {
       "year": "2025",
       "return_pct": "-11.5%",
       "trades": "94",
-      "win_rate_pct": "35.7%"
+      "win_rate_pct": "35.9%"
     },
     {
       "year": "2026",
-      "return_pct": "-44.3%",
-      "trades": "87",
-      "win_rate_pct": "35.7%"
+      "return_pct": "-48.2%",
+      "trades": "89",
+      "win_rate_pct": "35.9%"
     }
   ],
   "cta_headline": "Trade Crypto on OKX \u2014 0.08% Spot Fees",
@@ -109,9 +109,9 @@ On ETH, the SuperTrend acts as a trend filter. It won't catch every exact bottom
 
 ## 5-Year Performance on ETH
 
-Over five years (2021-11-29 → 2026-11-27), the SuperTrend + ATR Trailing Stop delivered a **-65.4% total return** on ETH-USD, compounding at **-19.1% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the SuperTrend + ATR Trailing Stop delivered a **-63.4% total return** on ETH-USD, compounding at **-18.2% annually**. 
 
-At **-0.87**, the SuperTrend earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
+At **-0.79**, the SuperTrend earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
 The catch? A **75.0% max drawdown**. At some point during this 5-year run, you'd have been down nearly 75% from peak equity. That's stomach-churning territory for most traders. If you can't handle that kind of drawdown, this isn't for you — or you need to size down.
 
@@ -119,17 +119,17 @@ The catch? A **75.0% max drawdown**. At some point during this 5-year run, you'd
 
 | Metric | Value | Verdict |
 |--------|-------|---------|
-| Sharpe Ratio | -0.87 | ❌ Weak |
+| Sharpe Ratio | -0.79 | ❌ Weak |
 | Max Drawdown | 75.0% | ⚠️ Significant |
-| Win Rate | 35.7% | ❌ Low — relies on outsized wins |
-| Profit Factor | 0.88 | ❌ Unprofitable |
+| Win Rate | 35.9% | ❌ Low — relies on outsized wins |
+| Profit Factor | 0.89 | ❌ Unprofitable |
 | Trades/Year | ~471 total | Active |
 
-The **profit factor of 0.88** tells the real story: when the SuperTrend fires, the winning signals don't outweigh the losers. Combined with a 35.7% win rate, this requires careful position sizing to be profitable.
+The **profit factor of 0.89** tells the real story: when the SuperTrend fires, the winning signals don't outweigh the losers. Combined with a 35.9% win rate, this requires careful position sizing to be profitable.
 
 ## Does the SuperTrend + ATR Trailing Stop Work on ETH?
 
-The supertrend + atr trailing stop struggled to generate meaningful edge on ETH over this 5-year period. With a **-0.87 Sharpe ratio** and **0.88 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
+The supertrend + atr trailing stop struggled to generate meaningful edge on ETH over this 5-year period. With a **-0.79 Sharpe ratio** and **0.89 profit factor**, the risk-adjusted returns are below what most systematic traders would consider acceptable.
 
 This doesn't mean the SuperTrend is useless — it may work better on different assets, timeframes, or when combined with other filters. But on ETH with default parameters over 5 years, it didn't produce a compelling standalone edge.
 
@@ -158,6 +158,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![SuperTrend + ATR Trailing Stop — Trade Signals on ETH-USD](/backtests/supertrend-atr-trailing-stop-eth-usd-trades.png)

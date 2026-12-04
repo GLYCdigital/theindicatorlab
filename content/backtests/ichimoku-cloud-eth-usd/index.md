@@ -1,10 +1,10 @@
 ---
 {
   "title": "Ichimoku \u2014 ETH Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
@@ -42,7 +42,7 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-17.2%",
+      "return_pct": "-15.5%",
       "trades": "0",
       "win_rate_pct": "35.1%"
     },
@@ -72,7 +72,7 @@
     },
     {
       "year": "2026",
-      "return_pct": "-44.3%",
+      "return_pct": "-48.2%",
       "trades": "9",
       "win_rate_pct": "35.1%"
     }
@@ -109,7 +109,7 @@ On ETH, the Ichimoku acts as a trend filter. It won't catch every exact bottom, 
 
 ## 5-Year Performance on ETH
 
-Over five years (2021-11-29 → 2026-11-27), the Ichimoku Cloud delivered a **+29.7% total return** on ETH-USD, compounding at **5.3% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the Ichimoku Cloud delivered a **+29.7% total return** on ETH-USD, compounding at **5.3% annually**. 
 
 At **0.21**, the Ichimoku earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
@@ -149,6 +149,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![Ichimoku Cloud — Trade Signals on ETH-USD](/backtests/ichimoku-cloud-eth-usd-trades.png)

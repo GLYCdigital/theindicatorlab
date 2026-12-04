@@ -1,10 +1,10 @@
 ---
 {
   "title": "RSI \u2014 ETH Backtest Results (5-Year)",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "draft": false,
   "type": "backtests",
-  "period": "2021-11-29 \u2192 2026-11-27",
+  "period": "2021-12-06 \u2192 2026-12-04",
   "metrics": [
     {
       "label": "Total Return",
@@ -42,7 +42,7 @@
   "yearly": [
     {
       "year": "2021",
-      "return_pct": "-17.2%",
+      "return_pct": "-15.5%",
       "trades": "0",
       "win_rate_pct": "19.0%"
     },
@@ -72,7 +72,7 @@
     },
     {
       "year": "2026",
-      "return_pct": "-44.3%",
+      "return_pct": "-48.2%",
       "trades": "4",
       "win_rate_pct": "19.0%"
     }
@@ -109,7 +109,7 @@ On ETH, the RSI acts as a trend filter. It won't catch every exact bottom, but i
 
 ## 5-Year Performance on ETH
 
-Over five years (2021-11-29 → 2026-11-27), the RSI Oversold/Overbought delivered a **-42.0% total return** on ETH-USD, compounding at **-10.3% annually**. 
+Over five years (2021-12-06 → 2026-12-04), the RSI Oversold/Overbought delivered a **-42.0% total return** on ETH-USD, compounding at **-10.3% annually**. 
 
 At **0.00**, the RSI earned less than one units of return for every unit of risk taken. For context, anything above 1.0 is considered good; above 1.5 is excellent.
 
@@ -149,6 +149,6 @@ Execute these signals with institutional-grade liquidity and the lowest fees in 
 *The Indicator Lab is supported by readers. Some links are affiliate links — we earn a commission at no extra cost to you.*
 
 
-<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: November 28, 2026. Not financial advice. Past performance does not guarantee future results.</small>
+<small>Data source: Yahoo Finance (yfinance). Backtest engine: backtrader. 95% position sizing. 0.1% commission per trade. Last refreshed: December 05, 2026. Not financial advice. Past performance does not guarantee future results.</small>
 
 ![RSI Oversold/Overbought — Trade Signals on ETH-USD](/backtests/rsi-oversold-overbought-eth-usd-trades.png)
