@@ -5392,7 +5392,7 @@
       "slug": "liquidity-sweep-detector",
       "title": "Liquidity Sweep Detector Review \u2014 Market Structure Indicator",
       "rating": 4,
-      "score": 8.5
+      "score": 8.6
     },
     {
       "slug": "liquidity-absorption-and-rejection-orderflow-maxmaserati",
@@ -8417,8 +8417,8 @@
       "score": 13.0
     },
     {
-      "slug": "shk-cci-rsi-stochrsi-fisher-blended-oscillator-divergence",
-      "title": "Shk CCI RSI Stochrsi Fisher Blended Oscillator Divergence Review",
+      "slug": "rsi-primed-stochastic-scalping-confluence",
+      "title": "RSI Primed Stochastic Scalping Confluence Review \u2014 Momentum",
       "rating": 4,
       "score": 13.0
     }
@@ -8710,6 +8710,32 @@
     }
   ],
   "divergence-long-short-signals": [
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adx-divergence",
+      "title": "ADX Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "ag-pro-obv-pressure-divergence-agpro-series",
+      "title": "Ag Pro OBV Pressure Divergence Agpro Series Review \u2014 Volume",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "aroon-divergence",
+      "title": "Aroon Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
+  "divergence-radar-axealgo": [
     {
       "slug": "accum-dist-divergence",
       "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
@@ -11413,6 +11439,32 @@
       "score": 8.0
     }
   ],
+  "eye-donchian-trade-plan-eyealgo": [
+    {
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-flow-channel",
+      "title": "Adaptive Flow Channel Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "alma-sd-bands-rakoquant",
+      "title": "Alma Sd Bands Rakoquant Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "alpha-signal-engine",
+      "title": "Alpha Signal Engine Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
   "eye-level-strength-eyealgo": [
     {
       "slug": "1h-4h-swing-high-low-zones-icc",
@@ -12479,6 +12531,32 @@
       "score": 8.0
     }
   ],
+  "fixed-rsi-buy-sell-signals": [
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-composite-oscillator-aco",
+      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-rsi-momentum-engine-algochief",
+      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "bolinger-bands-range-rsi-oscillator",
+      "title": "Bolinger Bands Range RSI Oscillator Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
   "flag-pattern": [
     {
       "slug": "1-trendline-strategy",
@@ -13261,6 +13339,18 @@
   ],
   "fvg-displacement-fill-scoring-slatinatrades": [
     {
+      "slug": "0dte-scalper-kalman-supertrend-and-adx-volatility-waves",
+      "title": "0DTE Scalper Kalman Supertrend And ADX Volatility Waves Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "4h-15m-alignment-trend-candles",
+      "title": "4h 15m Alignment Trend Candles Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "8020-system-indicator",
       "title": "8020 System Indicator Review \u2014 Trend Indicator",
       "rating": 4,
@@ -13269,18 +13359,6 @@
     {
       "slug": "absorption-detection",
       "title": "Absorption Detection Review \u2014 Volume Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "accumulation-swing-index",
-      "title": "Accumulation Swing Index Review \u2014 Trend Indicator",
-      "rating": 3,
-      "score": 5.0
-    },
-    {
-      "slug": "adaptive-ai-indicator",
-      "title": "Adaptive AI Indicator Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -15035,6 +15113,12 @@
       "score": 9.0
     },
     {
+      "slug": "rsi-primed-stochastic-scalping-confluence",
+      "title": "RSI Primed Stochastic Scalping Confluence Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
       "slug": "shk-cci-rsi-stochrsi-fisher-blended-oscillator-divergence",
       "title": "Shk CCI RSI Stochrsi Fisher Blended Oscillator Divergence Review",
       "rating": 4,
@@ -15043,12 +15127,6 @@
     {
       "slug": "ssl-hybrid",
       "title": "Ssl Hybrid Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 9.0
-    },
-    {
-      "slug": "stochastic-rsi-divergence",
-      "title": "Stochastic RSI Divergence Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 9.0
     }
@@ -15309,6 +15387,32 @@
     {
       "slug": "3-candle-sweep-maximopartners",
       "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
+  "htf-cisd-shift-entry-engine-tradewsamet": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "20-50-ema-pullback-tap-indicator",
+      "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "abcd-pattern",
+      "title": "Abcd Pattern Review \u2014 Chart Pattern Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -18591,6 +18695,12 @@
   ],
   "least-squares": [
     {
+      "slug": "accumulation-swing-index",
+      "title": "Accumulation Swing Index Review \u2014 Trend Indicator",
+      "rating": 3,
+      "score": 8.0
+    },
+    {
       "slug": "adaptive-bollinger-bands",
       "title": "Adaptive Bollinger Bands Review \u2014 Volatility Indicator",
       "rating": 4,
@@ -18605,12 +18715,6 @@
     {
       "slug": "adaptive-moving-average",
       "title": "Adaptive Moving Average Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 8.0
-    },
-    {
-      "slug": "adaptive-swing-timing-engine-algopoint",
-      "title": "Adaptive Swing Timing Engine Algopoint Review \u2014 Trend",
       "rating": 4,
       "score": 8.0
     }
@@ -19961,8 +20065,8 @@
       "score": 9.0
     },
     {
-      "slug": "multi-timeframe-supertrend-algotim",
-      "title": "Multi Timeframe Supertrend Algotim Review \u2014 Trend Indicator",
+      "slug": "mkb-ut-bot-swing-h1-time-frame-clean-edition",
+      "title": "Mkb Ut Bot Swing H1 Time Frame Clean Edition Review \u2014 Trend",
       "rating": 4,
       "score": 9.0
     }
@@ -22281,6 +22385,32 @@
       "score": 9.0
     }
   ],
+  "mkb-ut-bot-swing-h1-time-frame-clean-edition": [
+    {
+      "slug": "adaptive-decycler-supertrend-schizoquant",
+      "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "atr-based-position-sizing",
+      "title": "ATR Based Position Sizing Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "atr-trailing-stop-mtf",
+      "title": "ATR Trailing Stop MTF Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "atr-trailing-stop",
+      "title": "ATR Trailing Stop Review \u2014 Volatility Indicator",
+      "rating": 3,
+      "score": 9.0
+    }
+  ],
   "ml-vsa": [
     {
       "slug": "1-trendline-strategy",
@@ -22965,6 +23095,12 @@
       "score": 8.0
     },
     {
+      "slug": "accumulation-swing-index",
+      "title": "Accumulation Swing Index Review \u2014 Trend Indicator",
+      "rating": 3,
+      "score": 8.0
+    },
+    {
       "slug": "adaptive-ai-indicator",
       "title": "Adaptive AI Indicator Review \u2014 Trend Indicator",
       "rating": 4,
@@ -22973,12 +23109,6 @@
     {
       "slug": "adaptive-bollinger-bands",
       "title": "Adaptive Bollinger Bands Review \u2014 Volatility Indicator",
-      "rating": 4,
-      "score": 8.0
-    },
-    {
-      "slug": "adaptive-envelopes",
-      "title": "Adaptive Envelopes Review \u2014 Volatility Indicator",
       "rating": 4,
       "score": 8.0
     }
@@ -25423,6 +25553,32 @@
     {
       "slug": "a-l-p-h-a-x-surge",
       "title": "Alphax Surge Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
+  "opening-price-strength-algonorth": [
+    {
+      "slug": "20-50-ema-pullback-tap-indicator",
+      "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "absorption-detection",
+      "title": "Absorption Detection Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-ai-indicator",
+      "title": "Adaptive AI Indicator Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -28023,6 +28179,32 @@
     {
       "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
       "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
+  "price-action-concepts-b1k": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "20-50-ema-pullback-tap-indicator",
+      "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "4h-15m-alignment-trend-candles",
+      "title": "4h 15m Alignment Trend Candles Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -30658,7 +30840,7 @@
       "slug": "adaptive-rsi-momentum-engine-algochief",
       "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
       "rating": 4,
-      "score": 9.6
+      "score": 9.5
     },
     {
       "slug": "adaptive-composite-oscillator-aco",
@@ -31091,6 +31273,32 @@
     {
       "slug": "lca-indicator",
       "title": "Lca Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 13.0
+    }
+  ],
+  "rsi-primed-stochastic-scalping-confluence": [
+    {
+      "slug": "adaptive-composite-oscillator-aco",
+      "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "demarker-indicator",
+      "title": "Demarker Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "schaff-trend-cycle",
+      "title": "Schaff Trend Cycle Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 13.0
+    },
+    {
+      "slug": "shk-cci-rsi-stochrsi-fisher-blended-oscillator-divergence",
+      "title": "Shk CCI RSI Stochrsi Fisher Blended Oscillator Divergence Review",
       "rating": 4,
       "score": 13.0
     }
@@ -34957,14 +35165,14 @@
       "score": 13.0
     },
     {
-      "slug": "schaff-trend-cycle",
-      "title": "Schaff Trend Cycle Review \u2014 Trend Indicator",
+      "slug": "rsi-primed-stochastic-scalping-confluence",
+      "title": "RSI Primed Stochastic Scalping Confluence Review \u2014 Momentum",
       "rating": 4,
       "score": 13.0
     },
     {
-      "slug": "shk-cci-rsi-stochrsi-fisher-blended-oscillator-divergence",
-      "title": "Shk CCI RSI Stochrsi Fisher Blended Oscillator Divergence Review",
+      "slug": "schaff-trend-cycle",
+      "title": "Schaff Trend Cycle Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 13.0
     }
@@ -34989,8 +35197,8 @@
       "score": 16.0
     },
     {
-      "slug": "rsi-quadrature-phase-fusion-fibonacciflux",
-      "title": "RSI Quadrature Phase Fusion Fibonacciflux Review \u2014 Momentum",
+      "slug": "rsi-primed-stochastic-scalping-confluence",
+      "title": "RSI Primed Stochastic Scalping Confluence Review \u2014 Momentum",
       "rating": 4,
       "score": 13.0
     }
@@ -35818,7 +36026,7 @@
       "slug": "signal-fusion-engine",
       "title": "Signal Fusion Engine Review \u2014 Trend Indicator",
       "rating": 4,
-      "score": 12.2
+      "score": 12.3
     },
     {
       "slug": "breakout-signals-donchian-200-ema-volume-atr-easierstoc",
@@ -36473,6 +36681,32 @@
     {
       "slug": "helios-multi-session-orb-ib-vwap-atr",
       "title": "Helios Multi Session Orb Ib VWAP ATR Review \u2014 Volume",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
+  "swing-excursion-trend-backquant": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-decycler-supertrend-schizoquant",
+      "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "atr-percentile",
+      "title": "ATR Percentile Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "atr-trailing-stop-mtf",
+      "title": "ATR Trailing Stop MTF Review \u2014 Volatility Indicator",
       "rating": 4,
       "score": 9.0
     }
