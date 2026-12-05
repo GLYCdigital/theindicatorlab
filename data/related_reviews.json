@@ -831,6 +831,32 @@
       "score": 13.0
     }
   ],
+  "adaptive-fourier-transform-cci-quantalgo": [
+    {
+      "slug": "adaptive-alma-20",
+      "title": "Adaptive Alma 20 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-bollinger-bands",
+      "title": "Adaptive Bollinger Bands Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-breakout-oscillator-schizoquant",
+      "title": "Adaptive Breakout Oscillator Schizoquant Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
   "adaptive-liquidity-reclaim-map-phenlabs": [
     {
       "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
@@ -1911,14 +1937,14 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-moving-average",
-      "title": "Adaptive Moving Average Review \u2014 Trend Indicator",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "adaptive-t3-hull-backquant",
-      "title": "Adaptive T3 Hull Backquant Review \u2014 Trend Indicator",
+      "slug": "adaptive-moving-average",
+      "title": "Adaptive Moving Average Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -2073,8 +2099,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
-      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -3893,8 +3919,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-rsi-momentum-engine-algochief",
-      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -4237,6 +4263,32 @@
       "score": 5.0
     }
   ],
+  "bitcoin-power-law-of-lows-floor": [
+    {
+      "slug": "1-trendline-strategy",
+      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "6-indicator-master-fuel-zone-70-80",
+      "title": "6 Indicator Master Fuel Zone 70 80 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-trend-line",
+      "title": "Adaptive Trend Line Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-trend-lines",
+      "title": "Adaptive Trend Lines Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "bitcoin-superflip-supertrend-ema-trend-following-strategy": [
     {
       "slug": "breakout-signals-donchian-200-ema-volume-atr-easierstoc",
@@ -4387,8 +4439,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-moving-average",
-      "title": "Adaptive Moving Average Review \u2014 Trend Indicator",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -7039,8 +7091,8 @@
       "score": 5.0
     },
     {
-      "slug": "agreement-streak-analyzer-fibonacciflux",
-      "title": "Agreement Streak Analyzer Fibonacciflux Review \u2014 Momentum",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -7637,8 +7689,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-trend-line",
-      "title": "Adaptive Trend Line Review \u2014 Trend Indicator",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -7917,14 +7969,14 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-rsi-momentum-engine-algochief",
-      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "adaptive-t3-hull-backquant",
-      "title": "Adaptive T3 Hull Backquant Review \u2014 Trend Indicator",
+      "slug": "adaptive-rsi-momentum-engine-algochief",
+      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -11635,14 +11687,14 @@
       "score": 5.0
     },
     {
-      "slug": "adx-mtf",
-      "title": "ADX MTF Review \u2014 Trend Indicator",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "algo-market-structure",
-      "title": "Algo Market Structure Review \u2014 Market Structure Indicator",
+      "slug": "adx-mtf",
+      "title": "ADX MTF Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -13478,13 +13530,13 @@
       "slug": "geometric-price-time-square-projection-ver-1-0",
       "title": "Geometric Price Time Square Projection Ver 1 0 Review",
       "rating": 4,
-      "score": 6.1
+      "score": 6.2
     },
     {
       "slug": "perfect-squares",
       "title": "Perfect Squares Review \u2014 Trend Indicator",
       "rating": 4,
-      "score": 6.1
+      "score": 6.2
     },
     {
       "slug": "gann-fan",
@@ -18745,6 +18797,32 @@
       "score": 9.0
     }
   ],
+  "level-radar-gbb": [
+    {
+      "slug": "1-trendline-strategy",
+      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3d-market-profile-boswaves",
+      "title": "3d Market Profile Boswaves Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
+      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "advance-range-detector",
+      "title": "Advance Range Detector Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "leviathan-protocol-institutional-liquidity-sweep-sniper": [
     {
       "slug": "3-candle-sweep-maximopartners",
@@ -19365,6 +19443,32 @@
     {
       "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
       "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 9.0
+    }
+  ],
+  "liquidity-hunter-clean-signals": [
+    {
+      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
+      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "aj-ict-smc",
+      "title": "Aj ICT SMC Review \u2014 Market Structure Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "apex-order-block-liquidity-engine-aoble",
+      "title": "Apex Order Block Liquidity Engine Aoble Review",
       "rating": 4,
       "score": 9.0
     }
@@ -21761,6 +21865,32 @@
       "score": 9.0
     }
   ],
+  "market-structure-trap-breaker-reversal-phenlabs": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "4h-15m-alignment-trend-candles",
+      "title": "4h 15m Alignment Trend Candles Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "absorption-detection",
+      "title": "Absorption Detection Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "market-structure-trend": [
     {
       "slug": "alma-ema-ribbon-by-zdmre",
@@ -23939,8 +24069,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
-      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -24433,8 +24563,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-moving-average",
-      "title": "Adaptive Moving Average Review \u2014 Trend Indicator",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -25016,13 +25146,13 @@
       "slug": "accumulation-distribution-line-adl",
       "title": "Accumulation Distribution Line ADL Review \u2014 Trend Indicator",
       "rating": 4,
-      "score": 8.1
+      "score": 8.2
     },
     {
       "slug": "obv-mtf",
       "title": "OBV MTF Review \u2014 Volume Indicator",
       "rating": 4,
-      "score": 8.1
+      "score": 8.2
     },
     {
       "slug": "mfi-mtf",
@@ -25399,6 +25529,32 @@
       "title": "AI Predictive Flow Review \u2014 Market Structure Indicator",
       "rating": 4,
       "score": 8.0
+    }
+  ],
+  "online-trend-change-detector-markittick": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-decycler-supertrend-schizoquant",
+      "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "adaptive-t3-hull-backquant",
+      "title": "Adaptive T3 Hull Backquant Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
     }
   ],
   "onr-silver-bullet-m1d": [
@@ -25813,6 +25969,32 @@
     {
       "slug": "adaptive-liquidity-reclaim-map-phenlabs",
       "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
+  "order-block-delta-engine": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "4h-15m-alignment-trend-candles",
+      "title": "4h 15m Alignment Trend Candles Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
+      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
       "rating": 4,
       "score": 5.0
     }
@@ -28467,6 +28649,32 @@
       "title": "Chaikin Volatility Review \u2014 Volatility Indicator",
       "rating": 4,
       "score": 12.0
+    }
+  ],
+  "prime-time-gbb": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "20-50-ema-pullback-tap-indicator",
+      "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3d-market-profile-boswaves",
+      "title": "3d Market Profile Boswaves Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
     }
   ],
   "primitive-charts-session-candles": [
@@ -36939,8 +37147,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-rsi-momentum-engine-algochief",
-      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
@@ -37643,6 +37851,32 @@
     {
       "slug": "adaptive-composite-oscillator-aco",
       "title": "Adaptive Composite Oscillator Aco Review \u2014 Momentum",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
+  "tide-rider-rms-pullback-trend-strategy": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "20-50-ema-pullback-tap-indicator",
+      "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "absorption-detection",
+      "title": "Absorption Detection Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "accum-dist-divergence",
+      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -38681,8 +38915,8 @@
       "score": 5.0
     },
     {
-      "slug": "adaptive-rsi-momentum-engine-algochief",
-      "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
+      "slug": "adaptive-fourier-transform-cci-quantalgo",
+      "title": "Adaptive Fourier Transform CCI Quantalgo Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
     }
