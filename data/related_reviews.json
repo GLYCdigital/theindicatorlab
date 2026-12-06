@@ -71,8 +71,8 @@
       "score": 9.0
     },
     {
-      "slug": "keltner-channel-structure",
-      "title": "Keltner Channel Structure Review \u2014 Market Structure",
+      "slug": "helios-multi-session-orb-ib-vwap-atr",
+      "title": "Helios Multi Session Orb Ib VWAP ATR Review \u2014 Volume",
       "rating": 4,
       "score": 9.0
     }
@@ -1973,6 +1973,32 @@
       "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
       "rating": 4,
       "score": 5.0
+    }
+  ],
+  "almazov-trade-daily-volatility-breakout": [
+    {
+      "slug": "adaptive-flow-channel",
+      "title": "Adaptive Flow Channel Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-regression-breakout-map-gainz-algo",
+      "title": "Adaptive Regression Breakout Map Gainz Algo Review \u2014 Trend",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-swing-timing-engine-algopoint",
+      "title": "Adaptive Swing Timing Engine Algopoint Review \u2014 Trend",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "alpha-signal-engine",
+      "title": "Alpha Signal Engine Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
     }
   ],
   "almazov-trade-fvg-relay": [
@@ -5297,8 +5323,8 @@
       "score": 5.0
     },
     {
-      "slug": "aetheredge-structura-adaptive-price-action-intelligence",
-      "title": "Aetheredge Structura Adaptive Price Action Intelligence Review",
+      "slug": "adx-mtf",
+      "title": "ADX MTF Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -6835,6 +6861,32 @@
       "title": "Adaptive RSI Momentum Engine Algochief Review \u2014 Momentum",
       "rating": 4,
       "score": 5.0
+    }
+  ],
+  "clearwater-efficiency-adaptive-trend-strategy": [
+    {
+      "slug": "adaptive-alma-20",
+      "title": "Adaptive Alma 20 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-bollinger-bands",
+      "title": "Adaptive Bollinger Bands Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-breakout-oscillator-schizoquant",
+      "title": "Adaptive Breakout Oscillator Schizoquant Review \u2014 Momentum",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-chandelier-stop-pullback-signals-afd",
+      "title": "Adaptive Chandelier Stop Pullback Signals Afd Review",
+      "rating": 4,
+      "score": 9.0
     }
   ],
   "cloud-pro-ichimoku-confluence": [
@@ -8655,6 +8707,32 @@
       "title": "Alphax Surge Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
+    }
+  ],
+  "displaced-donchian-decycler-trend-breakout-strategy-with-mfi": [
+    {
+      "slug": "accumulation-distribution",
+      "title": "Accumulation Distribution Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "ag-pro-obv-pressure-divergence-agpro-series",
+      "title": "Ag Pro OBV Pressure Divergence Agpro Series Review \u2014 Volume",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "banker-hot-money-flow-tracker",
+      "title": "Banker Hot Money Flow Tracker Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "chaikin-cmf-divergence",
+      "title": "Chaikin CMF Divergence Review \u2014 Momentum Indicator",
+      "rating": 4,
+      "score": 9.0
     }
   ],
   "distributional-rank-momentum-nal": [
@@ -12193,6 +12271,32 @@
       "score": 5.0
     }
   ],
+  "fibonacci-pullback-and-reversal-zones-bullbyte": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "20-50-ema-pullback-tap-indicator",
+      "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "6-indicator-master-fuel-zone-70-80",
+      "title": "6 Indicator Master Fuel Zone 70 80 Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "fibonacci-retracement-auto": [
     {
       "slug": "1-trendline-strategy",
@@ -12663,6 +12767,12 @@
   ],
   "flip-break-momentum-pyramid": [
     {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "6-indicator-master",
       "title": "6 Indicator Master Review \u2014 Trend Indicator",
       "rating": 4,
@@ -12677,12 +12787,6 @@
     {
       "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
       "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "adaptive-t3-hull-backquant",
-      "title": "Adaptive T3 Hull Backquant Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -12919,6 +13023,32 @@
       "title": "Acceleration Deceleration Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 8.0
+    }
+  ],
+  "footprint-liquidity-map": [
+    {
+      "slug": "adaptive-liquidity-reclaim-map-phenlabs",
+      "title": "Adaptive Liquidity Reclaim Map Phenlabs Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "adaptive-smart-money-liquidity-sweep-levels-algoalpha",
+      "title": "Adaptive Smart Money Liquidity Sweep Levels Algoalpha Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "aj-ict-smc",
+      "title": "Aj ICT SMC Review \u2014 Market Structure Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "ajay-strong-smart-money-scalper",
+      "title": "Ajay Strong Smart Money Scalper Review \u2014 Volume Indicator",
+      "rating": 4,
+      "score": 9.0
     }
   ],
   "force-index-divergence": [
@@ -14917,8 +15047,8 @@
       "score": 9.0
     },
     {
-      "slug": "a-l-p-h-a-x-bollinger-keltner-volatility-pressure-system",
-      "title": "Alphax Bollinger Keltner Volatility Pressure System Review",
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 9.0
     }
@@ -15493,6 +15623,32 @@
       "title": "Candelacharts Value Area Reversals Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 9.0
+    }
+  ],
+  "htf-pivot-sweeps-afd": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "20-50-ema-pullback-tap-indicator",
+      "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-candle-sweep-maximopartners",
+      "title": "3 Candle Sweep Maximopartners Review \u2014 Market Structure",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-surge",
+      "title": "Alphax Surge Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
     }
   ],
   "htf-power-of-3-po3-with-trailing-stop": [
@@ -18369,14 +18525,14 @@
       "score": 5.0
     },
     {
-      "slug": "almazov-trade-london-breakout",
-      "title": "Almazov Trade London Breakout Review \u2014 Trend Indicator",
+      "slug": "almazov-trade-daily-volatility-breakout",
+      "title": "Almazov Trade Daily Volatility Breakout Review \u2014 Volatility",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "almazov-trade-random-draw-opening-range",
-      "title": "Almazov Trade Random Draw Opening Range Review \u2014 Trend",
+      "slug": "almazov-trade-london-breakout",
+      "title": "Almazov Trade London Breakout Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -24635,14 +24791,14 @@
       "score": 5.0
     },
     {
-      "slug": "almazov-trade-smt-monitor",
-      "title": "Almazov Trade Smt Monitor Review \u2014 Trend Indicator",
+      "slug": "almazov-trade-daily-volatility-breakout",
+      "title": "Almazov Trade Daily Volatility Breakout Review \u2014 Volatility",
       "rating": 4,
       "score": 5.0
     },
     {
-      "slug": "auto-fib-strategy-buy-sell",
-      "title": "Auto Fib Strategy Buy Sell Review \u2014 Trend Indicator",
+      "slug": "almazov-trade-smt-monitor",
+      "title": "Almazov Trade Smt Monitor Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -25158,7 +25314,7 @@
       "slug": "mfi-mtf",
       "title": "MFI MTF Review \u2014 Trend Indicator",
       "rating": 4,
-      "score": 7.7
+      "score": 7.8
     },
     {
       "slug": "obv-ma",
@@ -26383,8 +26539,8 @@
       "score": 5.0
     },
     {
-      "slug": "almazov-trade-fvg-relay",
-      "title": "Almazov Trade FVG Relay Review \u2014 Market Structure Indicator",
+      "slug": "almazov-trade-daily-volatility-breakout",
+      "title": "Almazov Trade Daily Volatility Breakout Review \u2014 Volatility",
       "rating": 4,
       "score": 5.0
     }
@@ -29301,6 +29457,32 @@
       "score": 8.0
     }
   ],
+  "quantverge-renko-trend": [
+    {
+      "slug": "renko-charts",
+      "title": "Renko Charts Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "renko-pulseflow-elite-by-sam-george-adaptive-trade-map",
+      "title": "Renko Pulseflow Elite By Sam George Adaptive Trade Map Review",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
+      "slug": "1-trendline-strategy",
+      "title": "1 Trendline Strategy Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    }
+  ],
   "quarterly-theory-ict-03-tradingfinder-precision-swing-points": [
     {
       "slug": "1h-4h-swing-high-low-zones-icc",
@@ -30447,6 +30629,12 @@
   ],
   "renko-charts": [
     {
+      "slug": "quantverge-renko-trend",
+      "title": "Quantverge Renko Trend Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 9.0
+    },
+    {
       "slug": "renko-pulseflow-elite-by-sam-george-adaptive-trade-map",
       "title": "Renko Pulseflow Elite By Sam George Adaptive Trade Map Review",
       "rating": 4,
@@ -30461,12 +30649,6 @@
     {
       "slug": "1h-4h-swing-high-low-zones-icc",
       "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "8020-system-indicator",
-      "title": "8020 System Indicator Review \u2014 Trend Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -30889,6 +31071,12 @@
   ],
   "rolling-candle-profile-with-buy-sell-signals-zeiierman": [
     {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "20-50-ema-pullback-tap-indicator",
       "title": "20 50 EMA Pullback Tap Indicator Review \u2014 Trend Indicator",
       "rating": 4,
@@ -30903,12 +31091,6 @@
     {
       "slug": "6-indicator-master",
       "title": "6 Indicator Master Review \u2014 Trend Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "adaptive-decycler-supertrend-schizoquant",
-      "title": "Adaptive Decycler Supertrend Schizoquant Review \u2014 Trend",
       "rating": 4,
       "score": 5.0
     }
@@ -32389,8 +32571,8 @@
       "score": 5.0
     },
     {
-      "slug": "almazov-trade-london-breakout",
-      "title": "Almazov Trade London Breakout Review \u2014 Trend Indicator",
+      "slug": "almazov-trade-daily-volatility-breakout",
+      "title": "Almazov Trade Daily Volatility Breakout Review \u2014 Volatility",
       "rating": 4,
       "score": 5.0
     }
@@ -37693,8 +37875,8 @@
       "score": 5.0
     },
     {
-      "slug": "almazov-trade-london-breakout",
-      "title": "Almazov Trade London Breakout Review \u2014 Trend Indicator",
+      "slug": "almazov-trade-daily-volatility-breakout",
+      "title": "Almazov Trade Daily Volatility Breakout Review \u2014 Volatility",
       "rating": 4,
       "score": 5.0
     }
@@ -38259,14 +38441,14 @@
       "score": 9.0
     },
     {
-      "slug": "atr-based-position-sizing",
-      "title": "ATR Based Position Sizing Review \u2014 Volatility Indicator",
+      "slug": "almazov-trade-daily-volatility-breakout",
+      "title": "Almazov Trade Daily Volatility Breakout Review \u2014 Volatility",
       "rating": 4,
       "score": 9.0
     },
     {
-      "slug": "chandelier-exit-mtf",
-      "title": "Chandelier Exit MTF Review \u2014 Momentum Indicator",
+      "slug": "atr-based-position-sizing",
+      "title": "ATR Based Position Sizing Review \u2014 Volatility Indicator",
       "rating": 4,
       "score": 9.0
     }
@@ -40394,7 +40576,7 @@
       "slug": "multi-timeframe-multi-indicator-dashboard",
       "title": "Multi Timeframe Multi Indicator Dashboard Review \u2014 Trend",
       "rating": 4,
-      "score": 12.6
+      "score": 12.7
     },
     {
       "slug": "artemis-adaptive-rsi",
@@ -40905,6 +41087,12 @@
       "score": 5.0
     },
     {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
       "slug": "a-l-p-h-a-x-surge",
       "title": "Alphax Surge Review \u2014 Trend Indicator",
       "rating": 4,
@@ -40913,12 +41101,6 @@
     {
       "slug": "absorption-detection",
       "title": "Absorption Detection Review \u2014 Volume Indicator",
-      "rating": 4,
-      "score": 5.0
-    },
-    {
-      "slug": "accum-dist-divergence",
-      "title": "Accum Dist Divergence Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 5.0
     }
@@ -42659,8 +42841,8 @@
       "score": 5.0
     },
     {
-      "slug": "almazov-trade-fvg-relay",
-      "title": "Almazov Trade FVG Relay Review \u2014 Market Structure Indicator",
+      "slug": "almazov-trade-daily-volatility-breakout",
+      "title": "Almazov Trade Daily Volatility Breakout Review \u2014 Volatility",
       "rating": 4,
       "score": 5.0
     }
@@ -43261,6 +43443,32 @@
       "title": "Aroon Divergence Review \u2014 Momentum Indicator",
       "rating": 4,
       "score": 9.0
+    }
+  ],
+  "wolfe-wave-pattern-epa-target-line-eta-time-lunqfx": [
+    {
+      "slug": "1h-4h-swing-high-low-zones-icc",
+      "title": "1h 4h Swing High Low Zones Icc Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "3-way-bollinger-trend-zynalgo",
+      "title": "3 Way Bollinger Trend Zynalgo Review \u2014 Volatility Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "a-l-p-h-a-x-surge",
+      "title": "Alphax Surge Review \u2014 Trend Indicator",
+      "rating": 4,
+      "score": 5.0
+    },
+    {
+      "slug": "abcd-pattern",
+      "title": "Abcd Pattern Review \u2014 Chart Pattern Indicator",
+      "rating": 4,
+      "score": 5.0
     }
   ],
   "wolfe-waves": [
