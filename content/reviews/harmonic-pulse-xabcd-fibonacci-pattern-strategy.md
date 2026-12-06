@@ -75,7 +75,7 @@ As a harmonic pattern tool with trend framing, this is a sensible, well-targeted
 ⭐⭐⭐⭐ — a solid specialist tool, held back from five stars only by the opacity around its exact rules.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

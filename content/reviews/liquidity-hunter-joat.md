@@ -73,7 +73,7 @@ A sensible concept executed as a trend-category structure tool, held back by a l
 _Note: this review is based on the indicator's concept and category only — no official description was available to verify specifics._
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

@@ -61,6 +61,6 @@ Related reads: [Machine Learning KNN review](/reviews/machine-learning-knn/) · 
 
 ---
 
-**Want the model's verdict, not the marketing?** The [Lab Report](/the-lab-report/) reads 123 indicators across 20 markets every 15 minutes and sends one consensus call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
+**Want the model's verdict, not the marketing?** The [Lab Report](/the-lab-report/) reads 178 indicators across 20 markets every 15 minutes and sends one consensus call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
 
 *All indicators shown on live TradingView charts. Running several ML scripts at once — classification, sequencing and smoothing — needs a plan that supports multiple indicators per chart: [compare TradingView plans here](https://www.tradingview.com/?aff_id=166324).*

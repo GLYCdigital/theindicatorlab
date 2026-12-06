@@ -76,7 +76,7 @@ Trend overlays generally adapt to whatever timeframe you apply them to, but the 
 Kalman Hull Kijun [BackQuant] is a well-conceived trend overlay that combines three legitimate techniques into one readable line. It earns four stars for the design thinking and the rarity of Kalman-based smoothing on TradingView. It loses a star because the lack of documentation puts the burden of understanding entirely on you — and because no smoothed trend tool escapes lag and range-chop weakness. If you want a smarter-than-average trend reference and you're willing to inspect the code, it's worth a look. If you need a documented, out-of-the-box system, keep searching.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

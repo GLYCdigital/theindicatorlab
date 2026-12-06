@@ -68,7 +68,7 @@ Discretionary trend traders who already use structure and want a confirmation os
 Four stars. The concept is sound and the execution sits well above the average trend oscillator, which is why it deserves recognition. The missing star reflects opacity: a tool this technical should explain itself more clearly, and the adaptive behavior makes it harder to trust without documentation. Install it if you want a confirmation layer with real math behind it — just do not treat it as a set-and-forget signal.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

@@ -73,7 +73,7 @@ Discretionary trend traders who already think in ranges and want a second set of
 A thoughtfully framed breakout tool that earns credit for treating range resolution as a judgment call rather than a trigger. The concept is sound, the category fit is right, and the range-first discipline it encourages is genuinely useful. What holds it back from top marks is the lack of transparency I could verify independently — you'll want to read the source page closely and confirm the inputs match your workflow before relying on it. For range-aware trend traders, it's a solid addition. **⭐⭐⭐⭐**
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

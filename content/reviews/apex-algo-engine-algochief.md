@@ -87,7 +87,7 @@ Discretionary trend traders who want a clean, rules-based overlay — particular
 ⭐⭐⭐⭐ — A well-constructed trend toolkit with a clear philosophy: fewer signals, cleaner charts, risk baked in. It earns four stars for the stepping baseline, the anti-spam signal logic and the HUD. It loses one because the heavy math is opaque and the candle recoloring won't suit everyone. If you want a disciplined trend overlay and you're willing to learn its behaviour on your own charts, it's worth a look.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

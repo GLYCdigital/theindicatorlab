@@ -84,7 +84,7 @@ Structure exists in every liquid market. No market-specific claims are made here
 Market Structured Trend Ladder is a well-conceived trend tool for traders who already respect market structure. The ladder concept — graduated trend context instead of a binary flip — is a meaningful step up from the arrow-and-alert crowd, and the structure-first foundation gives it a real robustness argument. It loses a star for the inherent lag of structure confirmation, the added reading complexity, and the fact that it's a context layer, not a complete method. If you trade trend and want a smarter filter, it's worth a look. If you want a plug-and-play signal machine, keep moving.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

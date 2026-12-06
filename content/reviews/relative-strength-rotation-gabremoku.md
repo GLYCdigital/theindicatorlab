@@ -95,7 +95,7 @@ Relative Strength Rotation [Gabremoku] earns **⭐⭐⭐⭐** for doing somethin
 It loses a star for the thin documentation — you are partly reverse-engineering the logic — and for being easy to misread as a signal generator when it is really a selection and context layer. Go in knowing it narrows the field; your chart work still closes the trade. If rotation is part of how you pick what to trade, it is a worthwhile addition. If you trade one instrument in a vacuum, skip it.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

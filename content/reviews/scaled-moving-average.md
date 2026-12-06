@@ -67,7 +67,7 @@ Trend followers and swing traders who want a no-fuss directional reference and a
 The Scaled Moving Average earns its keep by solving a specific, real problem — making a trend average behave more consistently across price scales — without dressing it up as a magic signal. It's honest, simple, and useful as a bias filter. It loses a star for the lack of documentation and the inherent lag you accept with any smoothed line. If you want a dependable trend backbone and you're willing to supply the timing yourself, this is a solid addition. **⭐⭐⭐⭐**
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

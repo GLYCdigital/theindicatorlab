@@ -83,7 +83,7 @@ Intraday discretionary traders — particularly gold and index scalpers on lower
 Wake Up Master does one job well: it puts the liquidity picture on a single chart and keeps it current. The sweep logic and level merging show someone who actually uses this kind of tool, and the documentation is unusually candid about limitations. It loses a star because it's a component, not a complete approach — you still need your own read on entries and risk. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

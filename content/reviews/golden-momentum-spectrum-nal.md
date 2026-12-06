@@ -83,7 +83,7 @@ Not documented. Momentum logic is universal in concept, but learn its behaviour 
 Four stars, not because it's flawless — the thin documentation is a genuine gap — but because the underlying concept is sound and the category focus is right. A momentum spectrum is a more useful way to think about trend energy than yet another threshold oscillator, and that earns it a place in a discretionary trader's toolkit. Just go in knowing it's a lens, not a compass. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

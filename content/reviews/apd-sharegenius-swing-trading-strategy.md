@@ -91,7 +91,7 @@ The [APD] Sharegenius Swing Trading Strategy earns four stars on concept and fit
 What holds it back from five stars is transparency. A tool that asks you to trust its signals should tell you how they're generated. Until that gap is filled, this is a solid trend companion for a trader willing to do their own verification — and a frustrating black box for one who isn't. Approach it as a second opinion, test it yourself, and it earns its place.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

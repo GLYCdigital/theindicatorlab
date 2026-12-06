@@ -63,7 +63,7 @@ This suits swing and intraday trend traders who prefer to enter on weakness rath
 Four stars. The concept is sound, the framework is disciplined, and it solves a real problem — turning a fuzzy "buy the dip" instinct into something consistent. I'm holding back the fifth star because the lack of documentation means you're partly flying blind until you've watched it work, and pullback logic will always struggle at trend turns. But as a structured trend-entry tool, it earns its place on the chart. Load it, watch it across a few instruments, and let the behaviour — not the name — make the case.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

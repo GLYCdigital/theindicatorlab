@@ -72,7 +72,7 @@ Swing and position traders who rotate across a diversified ETF universe and want
 This is a well-constructed implementation of a published methodology, with honest documentation and a clear purpose. It loses a star for the screener's locked benchmark and the inherent quietness of a six-condition filter — but if you run an ETF rotation process, it earns its place. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

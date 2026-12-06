@@ -99,6 +99,6 @@ Related reads: [Moving Average Cross review](/reviews/moving-average-cross/) · 
 
 ---
 
-**A custom script is only as good as the signals behind it.** The [Lab Report](/the-lab-report/) reads 123 indicators across 20 markets every 15 minutes and sends one call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
+**A custom script is only as good as the signals behind it.** The [Lab Report](/the-lab-report/) reads 178 indicators across 20 markets every 15 minutes and sends one call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
 
 *All screenshots are from TradingView. Writing and testing custom Pine Script needs a plan that supports saving scripts and multiple indicators per chart: [compare TradingView plans here](https://www.tradingview.com/?aff_id=166324).*

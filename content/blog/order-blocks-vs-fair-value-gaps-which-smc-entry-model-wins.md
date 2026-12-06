@@ -87,6 +87,6 @@ Related reads: [Order Blocks review](/reviews/order-blocks/) · [Fair Value Gap 
 
 ---
 
-**One zone on one chart is an opinion. Six timeframes agreeing is a signal.** The [Lab Report](/the-lab-report/) scans 123 indicators across 20 markets every 15 minutes and sends a single call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
+**One zone on one chart is an opinion. Six timeframes agreeing is a signal.** The [Lab Report](/the-lab-report/) scans 178 indicators across 20 markets every 15 minutes and sends a single call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
 
 *All screenshots from TradingView. Running SMC zones alongside structure and volume needs a plan with room for multiple indicators per chart: [compare TradingView plans here](https://www.tradingview.com/?aff_id=166324).*

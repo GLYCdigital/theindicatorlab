@@ -86,7 +86,7 @@ This is a thoughtful, well-intentioned blend of structure and volume that earns 
 ⭐⭐⭐⭐ — solid, useful, and worth a look if structural context is your thing. Not a holy grail, and it doesn't claim to be.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

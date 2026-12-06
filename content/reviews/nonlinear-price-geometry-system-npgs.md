@@ -84,7 +84,7 @@ NPGS earns **⭐⭐⭐⭐** for one reason: it's trying to do something more int
 Install it if you want a trend filter with a different conceptual flavor and you're willing to explore its behavior yourself. Skip it if you need full documentation before you trust a tool. That's the honest trade-off.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

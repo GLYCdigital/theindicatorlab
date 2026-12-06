@@ -73,7 +73,7 @@ The concept is sound and the methodology is real, which already puts it ahead of
 **Rating: ⭐⭐⭐⭐ (4/5)** — a genuinely probabilistic trend tool, marked down for the near-total absence of documentation.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

@@ -92,7 +92,7 @@ Traders who already like the UT Bot concept but are tired of chop whipsaws. It f
 V4 is a thoughtful upgrade to a familiar base. The consolidation filter, the WAIT transparency and the RB/RS engine are real additions rather than cosmetic ones, and the documentation is unusually clear about what each signal means. It loses a star for sheer configuration complexity — this is a tool you have to learn, not install and forget. If you run UT Bot-style trend logic and want fewer, better-qualified entries, it's a strong candidate. **⭐⭐⭐⭐**
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

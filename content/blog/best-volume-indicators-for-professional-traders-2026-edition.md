@@ -72,6 +72,6 @@ Related reads: [Volume Profile review](/reviews/volume-profile/) · [CVD review]
 
 ---
 
-**Want the full read, not just one chart?** The [Lab Report](/the-lab-report/) runs 123 indicators across 20 markets every 15 minutes, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets — so you see consensus and context, not a single volume print. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
+**Want the full read, not just one chart?** The [Lab Report](/the-lab-report/) runs 178 indicators across 20 markets every 15 minutes, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets — so you see consensus and context, not a single volume print. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
 
 *All chart screenshots are from TradingView. Multi-panel volume layouts — profile, delta and flow together — need a plan that supports several indicators per chart: [compare TradingView plans here](https://www.tradingview.com/?aff_id=166324).*

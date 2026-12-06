@@ -71,7 +71,7 @@ This suits price-action and structure traders who already understand swings, bre
 The idea is sound and the multi-timeframe structure framing is the right instinct. The execution details are under-documented, which costs it a star, but for traders who already speak the language of structure and BOS, this is a credible tool worth a look on a demo chart first. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

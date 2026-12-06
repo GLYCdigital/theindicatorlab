@@ -78,7 +78,7 @@ Discretionary gold traders who want a rules-based breakout framework to study, a
 A tightly scoped, well-documented mechanical strategy that does one thing properly. The absence of trade management and the 15-minute/XAUUSD lock keep it from a higher score, but the transparency about simulation assumptions deserves credit. **⭐⭐⭐⭐**
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

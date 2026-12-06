@@ -66,7 +66,7 @@ I have no documented basis to claim a best timeframe. Test it yourself on the ma
 Four stars, with a caveat. The concept is sound — leaning on the Donchian channel gives it credibility that a lot of flashy trend indicators lack, and the ambition to make the channel forward-looking is worth something. What holds it back from five is the missing documentation: for a tool that markets itself as predictive, you deserve to know how the prediction is built. It's a solid, interesting trend tool for traders willing to put in the observation time. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

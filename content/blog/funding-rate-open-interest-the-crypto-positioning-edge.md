@@ -72,4 +72,4 @@ That last point matters most. These indicators don't give you an information edg
 
 ---
 
-**Want it automated?** [The Lab Report](https://theindicatorlab.com/the-lab-report/) runs 123 indicators across 20 markets, including crypto funding and OI positioning. [Lab Edge](https://theindicatorlab.com/lab-edge/) covers 166 markets with weekly signals.
+**Want it automated?** [The Lab Report](https://theindicatorlab.com/the-lab-report/) runs 178 indicators across 20 markets, including crypto funding and OI positioning. [Lab Edge](https://theindicatorlab.com/lab-edge/) covers 166 markets with weekly signals.

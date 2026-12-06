@@ -77,7 +77,7 @@ For a discretionary trader who wants a clean regime filter, that's a fair trade.
 **Rating: ⭐⭐⭐⭐ (4/5)** — solid, honest, and useful, held back only by the built-in lag of the concept and thin documentation rather than any flaw in execution.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

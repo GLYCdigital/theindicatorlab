@@ -80,7 +80,7 @@ Daily Scalper UltraPro V2 gets **⭐⭐⭐⭐** from me, with a caveat. The rati
 Install it if you want a trend filter and you're willing to learn its behaviour by watching it. Skip it if you need documented logic before you'll trust a script on your chart. Either way, treat it as context for your own decisions, not a signal service.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

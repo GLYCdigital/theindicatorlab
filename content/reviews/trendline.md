@@ -86,7 +86,7 @@ If you want a calculated trend reference, moving-average overlays and channel-ba
 Four stars, not five — and the missing star is about documentation, not function. The concept is sound: a fixed, calculated trend reference solves a real problem for discretionary traders, and it does so without cluttering the chart or pretending to be a signal generator. What holds it back is that the catalog entry tells you almost nothing about how it behaves under the hood, so you're relying on chart observation rather than a spec sheet. If you already trade trendlines by hand, install it and see whether its reference agrees with your drawings. If it does, you've gained consistency. If you're looking for entries, keep looking — this isn't that tool, and it isn't trying to be.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

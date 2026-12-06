@@ -84,7 +84,7 @@ A well-conceived multi-factor trend strategy built on a solid foundation, held b
 **Rating: ⭐⭐⭐⭐ (4/5)** — the concept earns the stars; the missing docs keep it from five.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

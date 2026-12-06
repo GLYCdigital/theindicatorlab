@@ -74,7 +74,7 @@ The concept and execution are solid, but the documentation is too sparse to full
 ⭐⭐⭐⭐ — A well-conceived oscillator that does two jobs competently: reading participation momentum and flagging price/delta disagreement. It won't hand you trades, and it won't explain its own tuning. But as a confirmation layer for traders who already respect volume, it's a worthwhile addition to the toolkit.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

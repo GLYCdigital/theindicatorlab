@@ -79,7 +79,7 @@ OC Buy/Sell Signals does one job: it turns trend direction into discrete, scanna
 For traders who want a clean directional filter and are willing to validate it on their own charts, it's a reasonable addition to the toolkit. For anyone who needs to understand the mechanics before trusting a signal, the opacity is a genuine hurdle. **⭐⭐⭐⭐**
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

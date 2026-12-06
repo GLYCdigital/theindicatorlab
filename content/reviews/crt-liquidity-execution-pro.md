@@ -83,7 +83,7 @@ CRT Liquidity Execution PRO is a well-conceived tool aimed at a real problem: dr
 **Rating: ⭐⭐⭐⭐ (4/5)** — good idea, solid execution, undermined only by a documentation gap that's easy to fix and, as of now, isn't.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

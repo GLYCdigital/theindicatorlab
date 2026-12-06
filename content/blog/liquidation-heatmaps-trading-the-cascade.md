@@ -69,4 +69,4 @@ Use the heatmap to answer "where will it get violent." Use OI and funding to ans
 
 ---
 
-**Want it automated?** [The Lab Report](https://theindicatorlab.com/the-lab-report/) runs 123 indicators across 20 markets, including crypto positioning and liquidation levels. [Lab Edge](https://theindicatorlab.com/lab-edge/) covers 166 markets with weekly signals.
+**Want it automated?** [The Lab Report](https://theindicatorlab.com/the-lab-report/) runs 178 indicators across 20 markets, including crypto positioning and liquidation levels. [Lab Edge](https://theindicatorlab.com/lab-edge/) covers 166 markets with weekly signals.

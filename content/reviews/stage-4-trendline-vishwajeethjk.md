@@ -80,7 +80,7 @@ Moderately. The concept is simple; the lack of docs makes the first session a bi
 Stage 4 Trendline earns **⭐⭐⭐⭐** for doing a boring, useful thing well: turning a subjective manual task into a consistent, repeatable line. It won't wow you, and the missing documentation is a genuine knock. But if trendlines are already part of how you read a chart, this gives you a clean, consistent version of that read — and that's worth a slot. Install it if you think in trend structure; skip it if you want signals handed to you.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

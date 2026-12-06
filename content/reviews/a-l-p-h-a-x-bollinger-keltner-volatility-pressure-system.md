@@ -79,7 +79,7 @@ No source material supports a specific answer. Compression-and-expansion logic i
 A sensible, concept-first trend indicator built on a technique that has earned its place in technical analysis. It doesn't reinvent volatility — it packages two band systems and a pressure read into one view, which is genuinely convenient if you trade breakouts. The missing piece is transparency: thin documentation means you're partly trusting the label. Solid, useful, not revolutionary. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

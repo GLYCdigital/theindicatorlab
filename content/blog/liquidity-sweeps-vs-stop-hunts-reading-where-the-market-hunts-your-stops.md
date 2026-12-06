@@ -70,7 +70,7 @@ Combine that with levels that already matter — [Liquidity Levels](/reviews/liq
 
 A sweep is not a wick; it's a wick *plus* a rejected close *plus* follow-through. Trade the sequence, not the spike. If your stop sits exactly where every other trader's stop sits, no indicator will save you — moving it is the fix.
 
-**Want the direction question answered for you?** The [Lab Report](/the-lab-report/) reads 123 indicators across 20 markets every 15 minutes and sends one consensus verdict to your phone, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. 7-day free trial, cancel anytime.
+**Want the direction question answered for you?** The [Lab Report](/the-lab-report/) reads 178 indicators across 20 markets every 15 minutes and sends one consensus verdict to your phone, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. 7-day free trial, cancel anytime.
 
 ---
 

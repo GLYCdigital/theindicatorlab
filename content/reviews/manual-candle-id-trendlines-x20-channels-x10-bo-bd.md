@@ -82,7 +82,7 @@ It's as friendly as your chart-reading is. Beginners can use it, but the output 
 ⭐⭐⭐⭐ — A focused, honest tool that respects the trader's judgment instead of overriding it. It loses a star for the missing documentation and for being useless to anyone who wants automation. But if your edge lives in hand-drawn structure, this is the kind of workspace that keeps your chart clean and your thinking accountable. Install it if you draw your own lines; skip it if you want someone else to.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

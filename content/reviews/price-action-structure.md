@@ -81,7 +81,7 @@ If you already trade structure manually, this formalizes what you're doing. If y
 **Rating: ⭐⭐⭐⭐ (4/5)** — a solid, well-scoped structure tool. Docked one star for the documentation gap, not for what it does.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

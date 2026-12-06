@@ -76,7 +76,7 @@ The concept is timeframe-agnostic, but like any trend tool its usefulness depend
 The Clearwater Efficiency-Adaptive Trend Strategy earns **⭐⭐⭐⭐** because the underlying idea is sound and meaningfully different from the trend-indicator crowd. It's docked a star for thin public documentation — you're trusting the concept more than a manual, and that's a real cost. But if you want a trend filter that reasons about *movement quality* rather than just price location, this is a genuinely worthwhile addition to your toolkit. Install it as a filter, not a crutch, and it'll pull its weight.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

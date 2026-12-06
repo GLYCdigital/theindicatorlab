@@ -88,7 +88,7 @@ Liquidity Trap Radar PRO [Thomas] takes a real market mechanic — the stop-hunt
 It loses a star for the usual reasons: the name over-promises, there's no documentation to shorten the learning curve, and any detection tool will throw false positives you have to learn to filter. But as a structure-aware companion to your existing setup — a second opinion on whether that breakout is real — it's a sensible addition for the right kind of trader. Not a magic radar. A useful one, if you do the work.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

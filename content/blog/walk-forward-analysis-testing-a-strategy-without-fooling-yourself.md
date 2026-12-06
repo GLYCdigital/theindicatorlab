@@ -69,7 +69,7 @@ One backtest is an opinion. A clean walk-forward sequence is evidence. Optimize,
 
 If you want the shortcut on the bias side, [how to backtest like a professional](/blog/how-to-backtest-like-a-professional-on-tradingview/) covers the look-ahead and survivor traps that ruin results before walk-forward even starts.
 
-**Want the direction question answered for you?** The [Lab Report](/the-lab-report/) reads 123 indicators across 20 markets every 15 minutes and sends one consensus verdict to your phone, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. 7-day free trial, cancel anytime.
+**Want the direction question answered for you?** The [Lab Report](/the-lab-report/) reads 178 indicators across 20 markets every 15 minutes and sends one consensus verdict to your phone, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. 7-day free trial, cancel anytime.
 
 ---
 

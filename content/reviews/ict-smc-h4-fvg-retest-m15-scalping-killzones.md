@@ -81,7 +81,7 @@ If you already trade H4 gaps into M15 retests and respect killzone timing, it's 
 **Rating: ⭐⭐⭐⭐ (4/5)** — does one job well, for one type of trader, without pretending to be more than it is.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

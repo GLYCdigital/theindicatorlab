@@ -80,7 +80,7 @@ I can't confirm that from the available material. Check the indicator's behaviou
 Signed Realized Variance Trend earns **⭐⭐⭐⭐** for bringing a concept most retail traders never touch — signed realized variance — into a usable trend pane. It's not the easiest tool to learn, and it isn't a signal generator, but as a confirmation layer with a genuinely different angle it has real value. Four stars: strong and distinctive, with a learning curve that keeps it short of five.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

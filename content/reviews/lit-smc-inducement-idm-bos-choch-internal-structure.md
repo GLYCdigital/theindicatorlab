@@ -75,7 +75,7 @@ The Lit SMC IDM BOS CHOCH Internal Structure indicator does one job and does it 
 Four stars because it's a competent, focused tool for a specific methodology. It loses a star for the lack of clear public documentation, which leaves users to reverse-engineer exactly how it defines each structural event before they can trust it fully.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

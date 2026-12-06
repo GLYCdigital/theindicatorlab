@@ -85,7 +85,7 @@ Intraday traders who already think in levels and want the level map, the momentu
 A well-constructed level map with an unusual amount of intellectual honesty baked in. It won't tell you what to trade, and it's the first to admit it. If you trade intraday and want structure, momentum and a baseline check in one overlay, it earns its place. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

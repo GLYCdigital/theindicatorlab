@@ -78,7 +78,7 @@ Flip Break Momentum Pyramid earns ⭐⭐⭐⭐ for doing one job cleanly. The fl
 Install it if you want a momentum overlay that respects your process instead of replacing it. Skip it if you need documented settings and defined signals before you'll trust a tool.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

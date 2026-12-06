@@ -76,7 +76,7 @@ The Opening Delta Supply Demand Hybrid earns **⭐⭐⭐⭐** for a genuinely us
 If you trade intraday and care about what's behind the open, it's worth loading onto a chart and studying. Just don't expect it to hand you entries; it's a lens, not a trigger.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

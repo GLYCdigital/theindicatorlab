@@ -92,7 +92,7 @@ Weighted Extreme does one thing and does it with a cleaner idea than most channe
 **Rating: ⭐⭐⭐⭐ (4/5)** — earns the extra star for the channel math; loses one because the raw breakout condition will test your patience in chop.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

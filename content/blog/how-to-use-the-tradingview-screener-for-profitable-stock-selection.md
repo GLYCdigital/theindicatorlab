@@ -77,6 +77,6 @@ Related reads: [Volume Ratio review](/reviews/volume-ratio/) · [ATR review](/re
 
 ---
 
-**A screener finds the ticker — but the edge is in the consensus.** The [Lab Report](/the-lab-report/) reads 123 indicators across 20 markets every 15 minutes and sends one call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
+**A screener finds the ticker — but the edge is in the consensus.** The [Lab Report](/the-lab-report/) reads 178 indicators across 20 markets every 15 minutes and sends one call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
 
 *All screenshots are from TradingView. Running screener output alongside multi-indicator charts needs a plan that supports several indicators per chart: [compare TradingView plans here](https://www.tradingview.com/?aff_id=166324).*

@@ -77,7 +77,7 @@ Discretionary price-action traders who already think in terms of BOS, CHoCH and 
 Four stars. The core idea — structure as a measurable object rather than a hand-drawn sketch — is executed with unusual care: data-carrying event tags, failed breaks that admit failure, and a dealing range that reads back as actual numbers. It loses a star because the confirmation lag is structural, the ATR figures are timeframe-dependent, and it deliberately stops short of telling you what to do with any of it. If you already read structure by eye and want a second, quantified opinion, this earns its place on the chart. If you want signals, keep looking.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

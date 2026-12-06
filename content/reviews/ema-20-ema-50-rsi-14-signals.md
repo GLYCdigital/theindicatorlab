@@ -76,7 +76,7 @@ It's less suited to scalpers hunting rapid signals, or to anyone looking for a s
 This isn't a breakthrough indicator, and it doesn't pretend to be. What it is: a clean, honest, well-organized pairing of two EMA crossovers and RSI confirmation that saves you the mental overhead of checking three things manually. If you already trade trend continuation and want the RSI filter baked in, it earns its place on your chart. If you're expecting it to find trades for you, look elsewhere — no indicator does that, and this one wisely doesn't claim to. Four stars for doing a simple job properly.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

@@ -68,6 +68,6 @@ Related reads: [Multi-Timeframe Multi-Indicator Dashboard review](/reviews/multi
 
 ---
 
-**Running dashboards across multiple panes eats your indicator-per-chart budget fast.** The [Lab Report](/the-lab-report/) reads 123 indicators across 20 markets every 15 minutes and sends one consensus call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets — context without a chart-stacking habit. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
+**Running dashboards across multiple panes eats your indicator-per-chart budget fast.** The [Lab Report](/the-lab-report/) reads 178 indicators across 20 markets every 15 minutes and sends one consensus call, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets — context without a chart-stacking habit. [Try the Lab Report →](https://theindicatorlab.com/the-lab-report/)
 
 *All indicators shown on live TradingView charts. A multi-pane workspace only works if your plan allows enough indicators per chart: [compare TradingView plans here](https://www.tradingview.com/?aff_id=166324).*

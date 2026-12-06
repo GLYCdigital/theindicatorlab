@@ -84,7 +84,7 @@ Hull Suite by MRS is a solid, purposeful trend indicator built on a genuinely us
 A dependable trend read for traders who understand its limits. Not a magic bullet, and it doesn't pretend to be.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

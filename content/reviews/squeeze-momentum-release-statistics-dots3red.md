@@ -81,7 +81,7 @@ Discretionary squeeze traders who already know the setup and want evidence about
 A squeeze indicator with a scoreboard is a genuinely useful idea, and this one implements it with the right restraints — confirmed bars, one open release per type, a sample-size guard. The squeeze and momentum math is standard, so you're paying in complexity for the statistics layer, and those statistics are only valid for the chart and settings that produced them. That's a real limitation, but it's an honest one, and it's stated up front. If you trade squeeze releases and have never checked whether they work on your instrument, this is worth the install. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

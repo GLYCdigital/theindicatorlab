@@ -85,7 +85,7 @@ The source material doesn't list them. You'll need to open the script on Trading
 The concept is sound and the focus is right — opening-range tools have a real place in an intraday trader's toolkit, and adding a draw element is a reasonable angle. The script earns its four stars on the strength of the idea and its clean overlay format. It loses a star, honestly, to the documentation gap: with inputs and methodology left largely unexplained in the listing, you're asked to trust the chart rather than the spec. If you trade sessions and want a visual reference layer, it's worth loading up and seeing how it behaves on your instrument. Just go in expecting to do some of the discovery yourself.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

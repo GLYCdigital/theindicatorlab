@@ -89,7 +89,7 @@ Opening Price Strength is a well-conceived, narrow tool. It doesn't try to be ev
 The constraints are real: intraday only, timeframe-restricted, close-based updates, and a New York default clock to get your head around. If you trade session opens, though, it earns its place on the chart. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

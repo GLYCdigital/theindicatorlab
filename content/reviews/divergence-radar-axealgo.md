@@ -90,7 +90,7 @@ It is not for anyone looking for an entry trigger, and not for pure mechanical s
 Four stars. The concept is well executed, the confirmations add real information, and the documentation is more honest than anything else in this niche. It loses a star because the author's own testing shows the underlying premise — divergence as a directional signal — doesn't hold up, and the tool can only grade the evidence, not create an edge from it. Install it as a context layer, not a strategy. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

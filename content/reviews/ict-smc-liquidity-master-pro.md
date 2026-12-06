@@ -78,7 +78,7 @@ The ICT/SMC space on TradingView is crowded with tools that map liquidity and st
 A competent-looking structure overlay for traders who already speak the language. It earns four stars on concept and fit — automating SMC markup is genuinely useful for the right user. It loses a star for the missing documentation, which leaves the exact logic a black box and makes the "Pro" branding feel unearned. If you live in ICT/SMC terms and want your chart annotated for you, it's worth a look. If you need to know precisely what's under the hood before you commit, ask the developer first — and don't expect this to trade for you.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

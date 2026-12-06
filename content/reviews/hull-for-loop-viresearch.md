@@ -83,7 +83,7 @@ You can, but it's a trend tool. Most traders would pair it with a momentum or co
 The Hull For Loop/viResearch earns **⭐⭐⭐⭐** on the strength of its foundation. Building on the Hull formula is a sensible choice, and a single clean trend line that reduces lag is genuinely useful as a directional filter. It loses a star for opacity — the name tells you less than it should, and without documentation you're trusting the calculation rather than understanding it. If you want a fast trend overlay and you're comfortable supplying your own confirmation, it's a solid addition. If you demand full transparency before trusting an indicator, look elsewhere.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

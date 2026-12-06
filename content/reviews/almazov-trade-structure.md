@@ -69,7 +69,7 @@ Almazov Trade: Structure does something genuinely useful: it treats trend as a s
 **Rating: ⭐⭐⭐⭐ (4/5)** — a solid structural trend tool for traders who want context, not hand-holding.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

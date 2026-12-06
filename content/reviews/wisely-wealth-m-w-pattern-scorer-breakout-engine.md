@@ -81,7 +81,7 @@ This is a sensible, focused tool. It takes a classic chart pattern, adds a scori
 Still, for traders who work with M and W structures, it's a genuinely useful assistant that removes busywork and adds a layer of discipline. **⭐⭐⭐⭐** — solid, well-conceived, and worth a look, with the caveat that you should understand its behaviour on your own charts before sizing up.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

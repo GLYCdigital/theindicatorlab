@@ -77,7 +77,7 @@ Pivot Consolidation Zone earns its four stars by doing something genuinely usefu
 If you want a signal machine, look elsewhere. If you want a better map of the battlefield, this is worth a look.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

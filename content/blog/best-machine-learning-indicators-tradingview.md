@@ -22,7 +22,7 @@ From our archive of 558 TradingView indicator reviews, we selected the highest-r
 
 <div class="blog-affiliate-inline" style="margin: 1.75rem 0; padding: 1.25rem 1.5rem; background: linear-gradient(135deg, var(--card-bg) 0%, rgba(59,130,246,0.06) 100%); border: 2px solid #3b82f6; border-radius: var(--radius-lg);">
 <p style="margin:0 0 .5rem;font-weight:700;font-size:1.2rem;">🔬 Which AI indicator is actually firing today?</p>
-<p style="margin:0 0 1rem;color:var(--text-secondary);line-height:1.6;">An ML model is only useful if it's right <em>now</em>. The Lab Report reads <strong>123 indicators across 20 markets every 15 minutes</strong> and sends one consensus verdict — so you stop guessing which model to trust today.</p>
+<p style="margin:0 0 1rem;color:var(--text-secondary);line-height:1.6;">An ML model is only useful if it's right <em>now</em>. The Lab Report reads <strong>178 indicators across 20 markets every 15 minutes</strong> and sends one consensus verdict — so you stop guessing which model to trust today.</p>
 <p style="margin:0;display:flex;gap:.6rem;flex-wrap:wrap;">
 <a href="https://buy.stripe.com/9B64grdGmeWggu2fLbaAw0m"
    data-umami-event="stripe_click" data-umami-event-product="lab-report" data-umami-event-name="Lab Report" data-umami-event-price="$149/mo" data-umami-event-placement="blog-above-fold"
@@ -59,11 +59,11 @@ Ai_Source_Switching_Moving_Average filters out noise effectively, giving you a c
 
 ---
 
-**Short on time?** The three indicators above are the ones we'd actually install. Test them side-by-side on TradingView's free plan, then get a real-time read on all 123 indicators across 20 markets.
+**Short on time?** The three indicators above are the ones we'd actually install. Test them side-by-side on TradingView's free plan, then get a real-time read on all 178 indicators across 20 markets.
 
 <div class="blog-labreport-cta" style="margin:1.5rem 0;padding:1.4rem 1.5rem;background:linear-gradient(135deg,var(--card-bg) 0%,rgba(59,130,246,0.06) 100%);border:2px solid #3b82f6;border-radius:var(--radius-lg);">
 <p style="margin:0 0 .5rem;font-weight:700;font-size:1.25rem;">🔬 One verdict instead of 123 chart readings</p>
-<p style="margin:0 0 1rem;color:var(--text-secondary);line-height:1.6;">The Lab Report reads <strong>123 indicators across 20 markets</strong> and sends one consensus verdict to your phone every 15 minutes. <strong>7-day free trial</strong>, cancel anytime.</p>
+<p style="margin:0 0 1rem;color:var(--text-secondary);line-height:1.6;">The Lab Report reads <strong>178 indicators across 20 markets</strong> and sends one consensus verdict to your phone every 15 minutes. <strong>7-day free trial</strong>, cancel anytime.</p>
 <p style="margin:0;display:flex;gap:.6rem;flex-wrap:wrap;">
 <a href="https://buy.stripe.com/9B64grdGmeWggu2fLbaAw0m" data-umami-event="stripe_click" data-umami-event-product="lab-report" data-umami-event-name="Lab Report" data-umami-event-price="$149/mo" data-umami-event-placement="blog-footer" onclick="if(typeof umami!=='undefined'&&umami.track)umami.track('affiliate_click_lab-report',{target:'lab-report',review:'best-machine-learning-indicators-tradingview',placement:'blog-footer'});" style="display:inline-block;background:#3b82f6;color:#fff;font-weight:700;padding:11px 24px;border-radius:var(--radius);text-decoration:none;font-size:1.05rem;">Start 7-day free trial → $149/mo</a>
 <a href="/the-lab-report/" onclick="if(typeof umami!=='undefined'&&umami.track)umami.track('lab_report_learn_more',{review:'best-machine-learning-indicators-tradingview',placement:'blog-footer'});" style="display:inline-block;border:1px solid var(--card-border);color:var(--text);font-weight:600;padding:10px 22px;border-radius:var(--radius);text-decoration:none;font-size:1.05rem;">What is the Lab Report? →</a>
@@ -134,7 +134,7 @@ Our selection spans 9 trend indicators, 1 free indicators. The average rating ac
 
 Nine of these ten scripts disagree with each other on any given day — that's the whole problem with ML indicators. You can stack three of them on one chart and get three different probabilities.
 
-🔬 **The Lab Report** runs **123 indicators across 20 markets every 15 minutes** and delivers one consensus verdict to your phone. If you're using ML indicators to rank setups, this is the scoring layer underneath them. <a href="https://buy.stripe.com/9B64grdGmeWggu2fLbaAw0m" data-umami-event="stripe_click" data-umami-event-product="lab-report" data-umami-event-name="Lab Report" data-umami-event-price="$149/mo" data-umami-event-placement="blog-ml-cluster" onclick="if(typeof umami!=='undefined'&&umami.track)umami.track('affiliate_click_lab-report',{target:'lab-report',review:'best-machine-learning-indicators-tradingview',placement:'blog-ml-cluster'});">Start a 7-day trial → $149/mo</a> — or [see exactly what it tracks](/the-lab-report/).
+🔬 **The Lab Report** runs **178 indicators across 20 markets every 15 minutes** and delivers one consensus verdict to your phone. If you're using ML indicators to rank setups, this is the scoring layer underneath them. <a href="https://buy.stripe.com/9B64grdGmeWggu2fLbaAw0m" data-umami-event="stripe_click" data-umami-event-product="lab-report" data-umami-event-name="Lab Report" data-umami-event-price="$149/mo" data-umami-event-placement="blog-ml-cluster" onclick="if(typeof umami!=='undefined'&&umami.track)umami.track('affiliate_click_lab-report',{target:'lab-report',review:'best-machine-learning-indicators-tradingview',placement:'blog-ml-cluster'});">Start a 7-day trial → $149/mo</a> — or [see exactly what it tracks](/the-lab-report/).
 
 📈 **The Lab Edge** takes the same framework to **166 markets** as weekly time-series momentum signals — useful when you want the ML read without babysitting a chart. <a href="/lab-edge/" onclick="if(typeof umami!=='undefined'&&umami.track)umami.track('affiliate_click_lab-edge',{target:'lab-edge',review:'best-machine-learning-indicators-tradingview',placement:'blog-ml-cluster'});">See The Lab Edge →</a>
 

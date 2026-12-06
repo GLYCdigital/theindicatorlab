@@ -83,7 +83,7 @@ Fixed 1% is not the "beginner" setting. It's the setting that survives being wro
 
 Kelly maximises growth if you know your edge; fixed fractional maximises the chance you're still trading when you find out you didn't. Risk 1–2%, size off ATR stop distance, and let Kelly be the number you never exceed rather than the number you chase.
 
-**Want the direction question answered for you?** The [Lab Report](/the-lab-report/) reads 123 indicators across 20 markets every 15 minutes and sends one consensus verdict to your phone, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. 7-day free trial, cancel anytime.
+**Want the direction question answered for you?** The [Lab Report](/the-lab-report/) reads 178 indicators across 20 markets every 15 minutes and sends one consensus verdict to your phone, and [Lab Edge](/lab-edge/) adds weekly 166-market signal sets. 7-day free trial, cancel anytime.
 
 ---
 

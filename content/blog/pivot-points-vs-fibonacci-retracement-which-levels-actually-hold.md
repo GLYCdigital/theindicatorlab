@@ -101,4 +101,4 @@ Use pivots as your default grid. Use fibs as a secondary, structure-aware overla
 
 ---
 
-**Run the levels automatically:** [The Lab Report](https://theindicatorlab.com/the-lab-report/) — 123 indicators, 20 markets, signals every 15 minutes. [Lab Edge](https://theindicatorlab.com/lab-edge/) — 166 markets with weekly TSM signals. [Chart on TradingView](https://www.tradingview.com/?aff_id=166324).
+**Run the levels automatically:** [The Lab Report](https://theindicatorlab.com/the-lab-report/) — 178 indicators, 20 markets, signals every 15 minutes. [Lab Edge](https://theindicatorlab.com/lab-edge/) — 166 markets with weekly TSM signals. [Chart on TradingView](https://www.tradingview.com/?aff_id=166324).

@@ -73,7 +73,7 @@ Discretionary traders who already think in supply and demand and want the drawin
 A sensible, well-aimed tool for a specific job: automating multi-timeframe supply and demand zones. It won't make decisions for you, and the lack of public documentation is a genuine gap, but for traders who already use this framework the time saved on drawing is worth it. Four stars — strong at what it does, not a complete system. ⭐⭐⭐⭐
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

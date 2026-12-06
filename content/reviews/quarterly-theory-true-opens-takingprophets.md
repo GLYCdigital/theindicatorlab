@@ -105,7 +105,7 @@ Quarterly Theory True Opens does one job and does it carefully. The exact-open s
 If you already work in this framework, it's a clean, well-engineered replacement for manual drawing. If you're hoping it will tell you when to buy, it won't — and it never claims to.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

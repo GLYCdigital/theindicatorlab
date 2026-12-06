@@ -95,7 +95,7 @@ The ceiling is set by the methodology itself, not the code. Order blocks are sub
 **Rating: ⭐⭐⭐⭐ (4/5)** — a clean, honest implementation of a concept that's easy to fake and hard to do well. Points off because it's a visualization layer, not a decision-maker, and because the underlying concepts demand knowledge the indicator can't supply.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

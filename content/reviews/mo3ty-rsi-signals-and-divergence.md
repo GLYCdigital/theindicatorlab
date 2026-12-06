@@ -87,7 +87,7 @@ Mo3ty RSI – Signals and Divergence doesn't break new ground, and it doesn't pr
 It loses a star for being fundamentally derivative: much of what it does can be assembled from free tools, and the opaque computation layer sits awkwardly on top of an otherwise transparent metric. But as a workflow tool for discretionary momentum traders, it does its job without dressing it up as something it isn't. If RSI is already part of your process, this is a reasonable convenience worth trying. If you're hoping it'll hand you a system, keep looking.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

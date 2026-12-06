@@ -63,7 +63,7 @@ Two more things the roundups skip:
 - **Open source is a maintenance contract, not a one-time gift.** A script you can read is also a script you can fix. When TradingView deprecates a Pine function, open scripts get patched by the community within days. Closed ones just stop working, and you find out live.
 - **Free doesn't mean costless.** A free script that repaints costs you money in bad fills. Verify the code before you trust the signal — that's the whole point of open source, and it's wasted if you don't use it.
 
-If you'd rather not run this audit yourself every week, the [Lab Report](/the-lab-report/) does it for you across 123 indicators and 20 markets, with every script vetted for repainting and parameter robustness before it ships into a signal. [Lab Edge](/lab-edge/) extends that to weekly cross-market reads.
+If you'd rather not run this audit yourself every week, the [Lab Report](/the-lab-report/) does it for you across 178 indicators and 20 markets, with every script vetted for repainting and parameter robustness before it ships into a signal. [Lab Edge](/lab-edge/) extends that to weekly cross-market reads.
 
 The best open-source indicators aren't the most popular ones. They're the ones whose code you can read and agree with.
 

@@ -78,7 +78,7 @@ Discretionary traders who already think in terms of trend and volatility, and wh
 Keltner Rings [Quantum Algo] earns ⭐⭐⭐⭐ because the underlying approach is sound and the multi-ring structure adds genuine contextual value over a bare channel. It loses a star for the marketing-heavy name and the lack of accessible documentation, which leaves users doing more guesswork than they should. If you want a volatility-aware trend overlay and you're willing to spend an afternoon understanding how the rings behave on your instrument, it's worth a chart slot. If you need something plug-and-play with a manual, keep looking.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 

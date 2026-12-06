@@ -88,7 +88,7 @@ The Blackcat L3 Super CCI is a sensible, grounded tool. It doesn't oversell itse
 One star held back for the lack of transparent documentation — a tool this useful deserves a clear reference for its inputs so traders aren't guessing at sensitivity.
 ## Go Deeper with The Indicator Lab
 
-🔬 **The Lab Report** — 123 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
+🔬 **The Lab Report** — 178 indicators. 20 markets. One consensus verdict every 15 minutes. Stop guessing which indicator to trust.
 
 [Subscribe $149/mo →](https://theindicatorlab.com/the-lab-report/)
 
